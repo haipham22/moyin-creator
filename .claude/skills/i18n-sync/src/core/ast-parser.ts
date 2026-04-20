@@ -1,6 +1,8 @@
 import parser from '@babel/parser';
-import traverse from '@babel/traverse';
+import traverseModule from '@babel/traverse';
 import * as t from '@babel/types';
+
+const traverse = (traverseModule as any).default || traverseModule;
 import { createHash } from 'crypto';
 import type { DetectedString } from '../types.js';
 import { getNamespaceFromPath } from '../utils/config.js';
@@ -38,8 +40,8 @@ export class ASTParser {
     const ast = this.parse(code, filePath);
     const results: DetectedString[] = [];
 
-    traverse(ast, {
-      JSXText: (path) => {
+    (traverse as any)(ast, {
+      JSXText: (path: any) => {
         const text = path.node.value.trim();
         if (this.shouldTranslate(text) && !this.isInTransComponent(path)) {
           results.push({
@@ -55,7 +57,7 @@ export class ASTParser {
         }
       },
 
-      JSXAttribute: (path) => {
+      JSXAttribute: (path: any) => {
         if (t.isStringLiteral(path.node.value)) {
           const text = path.node.value.value;
           if (this.shouldTranslate(text)) {
@@ -74,7 +76,7 @@ export class ASTParser {
         }
       },
 
-      StringLiteral: (path) => {
+      StringLiteral: (path: any) => {
         if (this.isImportOrRequire(path)) return;
 
         const text = path.node.value;
@@ -94,8 +96,8 @@ export class ASTParser {
         }
       },
 
-      TemplateLiteral: (path) => {
-        const parts = path.node.quasis.map(q => q.value).join('');
+      TemplateLiteral: (path: any) => {
+        const parts = path.node.quasis.map((q: any) => q.value).join('');
         if (this.shouldTranslate(parts)) {
           results.push({
             file: filePath,

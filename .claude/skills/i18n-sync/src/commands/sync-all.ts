@@ -34,8 +34,7 @@ export async function syncAll(options: SyncOptions = {}): Promise<void> {
     log.step(1, 'Detecting hardcoded strings...');
     const astParser = new ASTParser();
     const files = await glob('src/components/**/*.{tsx,jsx}', {
-      ignore: config.excludePatterns,
-      cwd: config.projectRoot
+      ignore: config.excludePatterns
     });
 
     let allStrings: any[] = [];

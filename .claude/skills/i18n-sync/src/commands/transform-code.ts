@@ -41,15 +41,14 @@ export async function transformCode(options: Partial<TransformOptions> = {}): Pr
   log.divider();
 
   const files = await glob(`${scanPath}/**/*.{tsx,jsx}`, {
-    ignore: config.excludePatterns,
-    cwd: config.projectRoot
+    ignore: config.excludePatterns
   });
 
   const results: TransformResult[] = [];
   const allNewKeys: Record<string, Record<string, string>> = {};
 
   for (const file of files) {
-    const fullPath = join(config.projectRoot, file);
+    const fullPath = file;
     const code = fileTracker.readFile(fullPath);
 
     const strings = astParser.findHardcodedStrings(code, fullPath);
