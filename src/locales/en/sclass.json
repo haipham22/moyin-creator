@@ -1,0 +1,30 @@
+{
+  "panel": {
+    "title": "S-Class Panel",
+    "subtitle": "Advanced AI features and tools"
+  },
+  "actions": {
+    "analyze": "Analyze",
+    "process": "Process",
+    "export": "Export Results",
+    "reset": "Reset"
+  },
+  "features": {
+    "title": "Advanced Features",
+    "sceneAnalysis": "Scene Analysis",
+    "characterTracking": "Character Tracking",
+    "styleTransfer": "Style Transfer"
+  },
+  "settings": {
+    "title": "Settings",
+    "quality": "Quality",
+    "speed": "Processing Speed",
+    "advanced": "Advanced Options"
+  },
+  "status": {
+    "ready": "Ready",
+    "processing": "Processing...",
+    "complete": "Complete",
+    "failed": "Failed"
+  }
+}

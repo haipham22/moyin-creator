@@ -1,0 +1,41 @@
+{
+  "panel": {
+    "title": "Director Panel",
+    "subtitle": "Storyboard and shot management"
+  },
+  "actions": {
+    "addShot": "Add Shot",
+    "editShot": "Edit Shot",
+    "deleteShot": "Delete Shot",
+    "arrangeShots": "Arrange Shots",
+    "preview": "Preview",
+    "export": "Export Storyboard"
+  },
+  "shot": {
+    "title": "Shot",
+    "type": "Shot Type",
+    "duration": "Duration",
+    "camera": "Camera Movement",
+    "angle": "Camera Angle",
+    "composition": "Composition"
+  },
+  "storyboard": {
+    "title": "Storyboard",
+    "thumbnail": "Thumbnail",
+    "fullView": "Full View",
+    "gridView": "Grid View"
+  },
+  "timeline": {
+    "title": "Timeline",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "duration": "Duration"
+  },
+  "trailer": {
+    "title": "Trailer Generation",
+    "generate": "Generate Trailer",
+    "selectShots": "Select Shots",
+    "duration": "Duration",
+    "generating": "Generating trailer..."
+  }
+}

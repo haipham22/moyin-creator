@@ -1,6 +1,7 @@
 // Copyright (c) 2025 hotflow2024
 // Licensed under AGPL-3.0-or-later. See LICENSE for details.
 // Commercial licensing available. See COMMERCIAL_LICENSE.md.
+import './i18n'
 import { app, BrowserWindow, ipcMain, protocol, net, dialog, shell } from 'electron'
 import path from 'node:path'
 import fs from 'node:fs'

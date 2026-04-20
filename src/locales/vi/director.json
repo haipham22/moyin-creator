@@ -1,0 +1,41 @@
+{
+  "panel": {
+    "title": "Bảng Đạo diễn",
+    "subtitle": "Quản lý storyboard và góc quay"
+  },
+  "actions": {
+    "addShot": "Thêm Góc quay",
+    "editShot": "Chỉnh sửa Góc quay",
+    "deleteShot": "Xóa Góc quay",
+    "arrangeShots": "Sắp xếp Góc quay",
+    "preview": "Xem trước",
+    "export": "Xuất Storyboard"
+  },
+  "shot": {
+    "title": "Góc quay",
+    "type": "Loại Góc quay",
+    "duration": "Thời lượng",
+    "camera": "Chuyển động Máy quay",
+    "angle": "Góc Máy quay",
+    "composition": "Thành phần"
+  },
+  "storyboard": {
+    "title": "Storyboard",
+    "thumbnail": "Hình thu nhỏ",
+    "fullView": "Xem đầy đủ",
+    "gridView": "Xem dạng lưới"
+  },
+  "timeline": {
+    "title": "Dòng thời gian",
+    "startTime": "Thời gian bắt đầu",
+    "endTime": "Thời gian kết thúc",
+    "duration": "Thời lượng"
+  },
+  "trailer": {
+    "title": "Tạo Trailer",
+    "generate": "Tạo Trailer",
+    "selectShots": "Chọn Góc quay",
+    "duration": "Thời lượng",
+    "generating": "Đang tạo trailer..."
+  }
+}

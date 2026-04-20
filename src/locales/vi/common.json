@@ -1,0 +1,49 @@
+{
+  "app": {
+    "name": "Moyin Creator",
+    "tagline": "Công cụ Sản xuất Phim AI"
+  },
+  "navigation": {
+    "project": "Dự án",
+    "overview": "Tổng quan",
+    "help": "Trợ giúp",
+    "script": "Kịch bản",
+    "characters": "Nhân vật",
+    "scenes": "Cảnh",
+    "director": "Đạo diễn",
+    "sclass": "S-Class",
+    "freedom": "Tự do",
+    "assets": "Tài sản",
+    "media": "Phương tiện",
+    "export": "Xuất",
+    "settings": "Cài đặt"
+  },
+  "actions": {
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "edit": "Chỉnh sửa",
+    "create": "Tạo",
+    "generate": "Tạo",
+    "export": "Xuất",
+    "import": "Nhập"
+  },
+  "status": {
+    "loading": "Đang tải...",
+    "saving": "Đang lưu...",
+    "success": "Thành công",
+    "failed": "Thất bại"
+  },
+  "theme": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "switchToLight": "Chuyển sang chế độ sáng",
+    "switchToDark": "Chuyển sang chế độ tối"
+  },
+  "tooltips": {
+    "dashboard": "Bảng điều khiển Dự án",
+    "help": "Trợ giúp Sử dụng",
+    "settings": "Cài đặt Hệ thống",
+    "backToProjects": "Quay lại danh sách dự án"
+  }
+}

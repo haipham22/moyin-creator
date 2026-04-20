@@ -1,0 +1,49 @@
+{
+  "app": {
+    "name": "Moyin Creator",
+    "tagline": "AI Film Production Tool"
+  },
+  "navigation": {
+    "project": "Project",
+    "overview": "Overview",
+    "help": "Help",
+    "script": "Script",
+    "characters": "Characters",
+    "scenes": "Scenes",
+    "director": "Director",
+    "sclass": "S-Class",
+    "freedom": "Freedom",
+    "assets": "Assets",
+    "media": "Media",
+    "export": "Export",
+    "settings": "Settings"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "generate": "Generate",
+    "export": "Export",
+    "import": "Import"
+  },
+  "status": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "success": "Success",
+    "failed": "Failed"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "tooltips": {
+    "dashboard": "Project Dashboard",
+    "help": "Usage Help",
+    "settings": "System Settings",
+    "backToProjects": "Back to project list"
+  }
+}

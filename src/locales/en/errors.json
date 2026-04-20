@@ -1,0 +1,36 @@
+{
+  "general": {
+    "unknown": "An unknown error occurred",
+    "network": "Network error. Please check your connection.",
+    "timeout": "Request timed out. Please try again.",
+    "unauthorized": "Unauthorized. Please check your credentials."
+  },
+  "api": {
+    "missingKey": "API key is missing",
+    "invalidKey": "API key is invalid",
+    "quotaExceeded": "API quota exceeded",
+    "rateLimit": "Rate limit exceeded. Please try again later."
+  },
+  "file": {
+    "notFound": "File not found",
+    "invalidFormat": "Invalid file format",
+    "uploadFailed": "File upload failed",
+    "saveFailed": "Failed to save file"
+  },
+  "project": {
+    "loadFailed": "Failed to load project",
+    "saveFailed": "Failed to save project",
+    "corrupted": "Project file is corrupted"
+  },
+  "generation": {
+    "failed": "Generation failed",
+    "cancelled": "Generation cancelled",
+    "timeout": "Generation timed out"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalid": "Invalid input",
+    "tooShort": "Too short",
+    "tooLong": "Too long"
+  }
+}

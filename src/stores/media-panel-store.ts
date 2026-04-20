@@ -30,21 +30,21 @@ export interface NavItem {
 
 // Main navigation items (top section)
 export const mainNavItems: NavItem[] = [
-  { id: "overview", label: "概览", icon: LayoutDashboardIcon },
-  { id: "script", label: "剧本", icon: FileTextIcon, phase: "01" },
-  { id: "characters", label: "角色", icon: UsersIcon, phase: "02" },
-  { id: "scenes", label: "场景", icon: MapPinIcon, phase: "02" },
-  { id: "director", label: "导演", icon: ClapperboardIcon, phase: "03" },
-  { id: "sclass", label: "S级", icon: SparklesIcon, phase: "03" },
-  { id: "assets", label: "资产", icon: FolderOpenIcon },
-  { id: "media", label: "素材", icon: VideoIcon },
-  { id: "export", label: "导出", icon: FilmIcon, phase: "04" },
-  { id: "freedom", label: "自由", icon: PaletteIcon, phase: "02" },
+  { id: "overview", label: "common.navigation.overview", icon: LayoutDashboardIcon },
+  { id: "script", label: "common.navigation.script", icon: FileTextIcon, phase: "01" },
+  { id: "characters", label: "common.navigation.characters", icon: UsersIcon, phase: "02" },
+  { id: "scenes", label: "common.navigation.scenes", icon: MapPinIcon, phase: "02" },
+  { id: "director", label: "common.navigation.director", icon: ClapperboardIcon, phase: "03" },
+  { id: "sclass", label: "common.navigation.sclass", icon: SparklesIcon, phase: "03" },
+  { id: "assets", label: "common.navigation.assets", icon: FolderOpenIcon },
+  { id: "media", label: "common.navigation.media", icon: VideoIcon },
+  { id: "export", label: "common.navigation.export", icon: FilmIcon, phase: "04" },
+  { id: "freedom", label: "common.navigation.freedom", icon: PaletteIcon, phase: "02" },
 ];
 
 // Bottom navigation items
 export const bottomNavItems: NavItem[] = [
-  { id: "settings", label: "设置", icon: SettingsIcon },
+  { id: "settings", label: "common.navigation.settings", icon: SettingsIcon },
 ];
 
 // Legacy exports for compatibility

@@ -1,0 +1,49 @@
+{
+  "app": {
+    "name": "魔因漫创",
+    "tagline": "AI 影视生产工具"
+  },
+  "navigation": {
+    "project": "项目",
+    "overview": "概览",
+    "help": "帮助",
+    "script": "剧本",
+    "characters": "角色",
+    "scenes": "场景",
+    "director": "导演",
+    "sclass": "S级",
+    "freedom": "自由",
+    "assets": "资产",
+    "media": "素材",
+    "export": "导出",
+    "settings": "设置"
+  },
+  "actions": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "create": "创建",
+    "generate": "生成",
+    "export": "导出",
+    "import": "导入"
+  },
+  "status": {
+    "loading": "加载中...",
+    "saving": "保存中...",
+    "success": "成功",
+    "failed": "失败"
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "switchToLight": "切换到浅色模式",
+    "switchToDark": "切换到深色模式"
+  },
+  "tooltips": {
+    "dashboard": "项目仪表盘",
+    "help": "使用帮助",
+    "settings": "系统设置",
+    "backToProjects": "返回项目列表"
+  }
+}

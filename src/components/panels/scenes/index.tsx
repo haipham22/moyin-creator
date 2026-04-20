@@ -11,6 +11,7 @@
  */
 
 import { useMemo } from "react";
+import { useTranslation } from "react-i18next";
 import { useSceneStore, type Scene } from "@/stores/scene-store";
 import { useAppSettingsStore } from "@/stores/app-settings-store";
 import { useProjectStore } from "@/stores/project-store";
@@ -24,6 +25,7 @@ import { SceneGallery } from "./scene-gallery";
 import { SceneDetail } from "./scene-detail";
 
 export function ScenesView() {
+  const { t } = useTranslation();
   const { scenes, selectedSceneId, selectScene } = useSceneStore();
   const { resourceSharing } = useAppSettingsStore();
   const { activeProjectId } = useProjectStore();

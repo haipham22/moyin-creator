@@ -1,0 +1,246 @@
+{
+  "panel": {
+    "title": "Script Panel",
+    "subtitle": "Parse and manage your screenplay"
+  },
+  "mode": {
+    "import": "Import",
+    "create": "Create"
+  },
+  "input": {
+    "placeholder": "Enter your script here...",
+    "label": "Script Content",
+    "clear": "Clear Script",
+    "import": "Import Script",
+    "create": "Create from Idea",
+    "pasteScript": "Paste complete script (including outline, character bios, episode content)",
+    "supportedFormats": "Supported formats:\n• Episode X (episode marker)\n• **1-1 Day Location** (scene header)\n• Characters: Character A, Character B\n• Character Name: (action) dialogue\n• △Action description\n• [Subtitle][Flashback] etc.",
+    "importSuccess": "✓ Import successful! Click episode name in right panel to generate shots",
+    "missingTitles": "⚠ {{count}} episodes missing titles, can use AI calibration to generate",
+    "importFailed": "Import failed: {{error}}",
+    "processing": "Processing...",
+    "secondPassCalibration": "🔄 Second pass calibration...",
+    "ideaPlaceholder": "e.g., A heartwarming story about an introverted programmer who meets a cheerful girl at a coffee shop...",
+    "generating": "Generating...",
+    "aiGenerate": "AI Generate Script",
+    "generatedScript": "Generated script (editable)",
+    "nextSteps": "✨ Script generated, next steps",
+    "nextStepScenes": "Select scenes in middle panel → Click 'Go to Scene Library' in right panel to generate backgrounds",
+    "nextStepCharacters": "Select characters → Click 'Go to Character Library' in right panel to generate appearances",
+    "nextStepShots": "Select shots → Click 'Go to AI Director' in right panel to generate videos"
+  },
+  "settings": {
+    "scriptLanguage": "Script Language",
+    "promptLanguage": "Prompt Language",
+    "chinese": "Chinese",
+    "japanese": "Japanese",
+    "sceneCount": "Scene Count (optional)",
+    "shotCount": "Shot Count (optional)",
+    "visualStyle": "Visual Style",
+    "visualStyleDesc": "This style will be used to generate visual descriptions during AI shot calibration",
+    "duration": "Duration",
+    "style": "Style",
+    "auto": "Auto",
+    "custom": "Custom...",
+    "cancel": "Cancel",
+    "promptLanguageDesc": "Controls AI calibration to generate Chinese/English prompts, default Chinese only reduces generation pressure"
+  },
+  "language": {
+    "chineseOnly": "Chinese only",
+    "englishOnly": "English only",
+    "chineseEnglish": "Chinese + English",
+    "auto": "Auto"
+  },
+  "duration": {
+    "1min": "1 minute",
+    "2min": "2 minutes",
+    "3min": "3 minutes"
+  },
+  "sceneCount": {
+    "1": "1 scene",
+    "2": "2 scenes",
+    "3": "3 scenes",
+    "4": "4 scenes",
+    "5": "5 scenes",
+    "6": "6 scenes",
+    "8": "8 scenes",
+    "10": "10 scenes"
+  },
+  "shotCount": {
+    "3": "3 shots",
+    "4": "4 shots",
+    "5": "5 shots",
+    "6": "6 shots",
+    "8": "8 shots",
+    "10": "10 shots",
+    "12": "12 shots"
+  },
+  "steps": {
+    "importScript": "Import Script",
+    "titleCalibration": "AI Title Calibration",
+    "synopsisGeneration": "AI Synopsis Generation",
+    "shotCalibration": "AI Shot Calibration",
+    "characterCalibration": "AI Character Calibration",
+    "sceneCalibration": "AI Scene Calibration",
+    "secondPass": "Second Pass"
+  },
+  "api": {
+    "notConfigured": "API Not Configured",
+    "configureApiKey": "Please configure API key in settings"
+  },
+  "buttons": {
+    "importing": "Importing...",
+    "importFullScript": "Import Complete Script",
+    "aiCalibrating": "AI Calibrating...",
+    "aiCalibrate": "AI Calibration (generate {{count}} episode titles)",
+    "generatingSynopsis": "Generating synopsis...",
+    "generateSynopsis": "Generate Synopsis ({{count}} episodes missing)",
+    "regenerateSynopsis": "Regenerate Synopsis",
+    "parsing": "Parsing...",
+    "aiParse": "AI Parse Script"
+  },
+  "shotList": {
+    "shotImageGenerated": "Shot {{index}} image generation complete",
+    "shotImageFailed": "Shot {{index}} generation failed: {{error}}",
+    "generateImagesFirst": "Please generate images first",
+    "shotVideoGenerated": "Shot {{index}} video generation complete",
+    "shotVideoFailed": "Shot {{index}} video generation failed: {{error}}",
+    "allImagesGenerated": "All shots have generated images",
+    "generating": "Generating {{completed}}/{{total}}",
+    "batchComplete": "Batch generation complete: {{completed}}/{{total}}",
+    "generatingImages": "Generating...",
+    "batchGenerateImages": "Batch Generate Images",
+    "shot": "Shot {{index}}",
+    "regenerateImage": "Regenerate",
+    "generateImage": "Generate Image",
+    "regenerateVideo": "Regenerate",
+    "generateVideo": "Generate Video",
+    "selectStyle": "Select Style",
+    "defaultStyle": "Default Style",
+    "noOtherStyles": "No other styles available",
+    "imagesCompleted": "Images: {{imagesCompleted}}/{{total}} · Videos: {{videosCompleted}}/{{total}}"
+  },
+  "export": {
+    "title": "Export Material Package",
+    "description": "Can be used in video editing software like Jianying, PR, etc.",
+    "totalShots": "Total Shots",
+    "imagesReady": "Images Ready",
+    "videosReady": "Videos Ready",
+    "exportImages": "Export Images",
+    "exportVideos": "Export Videos",
+    "folderStructure": "Folder structure: images/, videos/, manifest.json",
+    "includesMetadata": "Includes manifest.json metadata file",
+    "exporting": "Exporting...",
+    "selectFolder": "Select folder to export",
+    "noMaterials": "Please generate shot images or videos first",
+    "noExportableMaterials": "No exportable materials",
+    "preparingExport": "Preparing export...",
+    "exportComplete": "Export complete!",
+    "exportFailed": "Export failed: {{error}}",
+    "preparingDownload": "Preparing download...",
+    "downloadComplete": "Download complete!",
+    "downloadFailed": "Download failed: {{error}}"
+  },
+  "shotBreakdown": {
+    "noShots": "No shots yet",
+    "parseScriptFirst": "Parse script then click 'Generate Shot List'",
+    "scene": "Scene {{index}}",
+    "shot": "Shot {{index}}",
+    "imageGenerated": "Image generated",
+    "videoGenerated": "Video generated"
+  },
+  "propertyPanel": {
+    "status": {
+      "pending": "Not Started",
+      "inProgress": "In Progress",
+      "completed": "Completed"
+    },
+    "sceneInfo": "Scene Information",
+    "location": "Location: {{location}}",
+    "time": "Time: {{time}}",
+    "atmosphere": "Atmosphere: {{atmosphere}}",
+    "sceneDesign": "Scene Design",
+    "visualDescription": "Visual Description",
+    "architectureStyle": "Architecture Style",
+    "lightingDesign": "Lighting Design",
+    "colorPalette": "Color Palette",
+    "eraDetails": "Era Details",
+    "keyProps": "Key Props",
+    "spatialLayout": "Spatial Layout"
+  },
+  "episode": {
+    "title": "Episodes",
+    "add": "Add Episode",
+    "edit": "Edit Episode",
+    "delete": "Delete Episode",
+    "structure": "Episode Structure",
+    "autoComplete": "Auto Complete Structure",
+    "detail": "Episode Detail",
+    "shots": "Episode Shots",
+    "sceneShots": "Scene Shots"
+  },
+  "scene": {
+    "title": "Scenes",
+    "add": "Add Scene",
+    "expand": "Expand All",
+    "collapse": "Collapse All",
+    "calibrate": "Calibrate Scenes",
+    "calibrating": "Calibrating...",
+    "detail": "Scene Detail",
+    "basicInfo": "Basic Information",
+    "location": "Location",
+    "time": "Time",
+    "atmosphere": "Atmosphere",
+    "design": "Scene Design",
+    "visualPrompt": "Visual Prompt",
+    "architectureStyle": "Architecture Style",
+    "lightingDesign": "Lighting Design",
+    "colorPalette": "Color Palette",
+    "eraDetails": "Era Details",
+    "keyProps": "Key Props",
+    "spatialLayout": "Spatial Layout"
+  },
+  "shot": {
+    "title": "Shots",
+    "type": "Shot Type",
+    "duration": "Duration",
+    "camera": "Camera Angle",
+    "generate": "Generate Shots",
+    "regenerate": "Regenerate Shots",
+    "calibrate": "Calibrate Shots"
+  },
+  "character": {
+    "title": "Characters",
+    "extract": "Extract Characters",
+    "calibrate": "Calibrate Characters",
+    "sortByImportance": "Sort by Importance"
+  },
+  "actions": {
+    "parse": "Parse Script",
+    "generate": "Generate",
+    "export": "Export Metadata",
+    "sync": "Sync to Series"
+  },
+  "status": {
+    "parsing": "Parsing script...",
+    "generating": "Generating shots...",
+    "calibrating": "Calibrating...",
+    "complete": "Complete",
+    "failed": "Failed"
+  },
+  "messages": {
+    "structureComplete": "Structure complete: parsed {{count}} scenes",
+    "shotsGenerated": "Generated {{count}} shots",
+    "charactersExtracted": "Extracted {{count}} characters",
+    "enterScriptContent": "Please enter script content",
+    "enterStoryIdea": "Please enter story idea",
+    "shotGenerationComplete": "Episode {{episode}} shot generation complete! {{count}} shots generated",
+    "allShotsGenerated": "All {{count}} episodes shot generation complete!",
+    "titleCalibrationComplete": "Calibration complete! Generated titles for {{count}} episodes",
+    "shotCalibrationComplete": "Shot calibration complete! Optimized {{calibrated}}/{{total}} shots",
+    "sceneCalibrationComplete": "Scene calibration complete!",
+    "synopsisGenerationComplete": "Synopsis generation complete! Generated synopses for {{count}} episodes",
+    "episodeSceneCalibrationComplete": "Episode {{episode}} scene calibration complete!",
+    "characterCreationComplete": "Multi-stage character creation complete! Created {{stageCount}} stage characters for {{characterCount}} characters"
+  }
+}

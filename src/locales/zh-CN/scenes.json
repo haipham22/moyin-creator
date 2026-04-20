@@ -1,0 +1,80 @@
+{
+  "panel": {
+    "title": "场景面板",
+    "subtitle": "管理场景库和生成"
+  },
+  "actions": {
+    "add": "添加场景",
+    "edit": "编辑场景",
+    "delete": "删除场景",
+    "generate": "生成场景",
+    "batchGenerate": "批量生成",
+    "regenerate": "重新生成"
+  },
+  "scene": {
+    "name": "场景名称",
+    "description": "场景描述",
+    "location": "地点",
+    "timeOfDay": "时间",
+    "weather": "天气",
+    "mood": "氛围"
+  },
+  "gallery": {
+    "title": "场景库",
+    "empty": "暂无场景",
+    "emptyHint": "生成场景以开始使用",
+    "breadcrumb": "场景库",
+    "searchPlaceholder": "搜索场景...",
+    "newFolder": "新建",
+    "thisEpisode": "本集",
+    "allEpisodes": "全剧",
+    "folders": "文件夹"
+  },
+  "generation": {
+    "title": "场景生成",
+    "prompt": "场景描述",
+    "style": "艺术风格",
+    "generate": "生成",
+    "regenerate": "重新生成",
+    "generating": "正在生成..."
+  },
+  "filters": {
+    "all": "全部场景",
+    "interior": "室内",
+    "exterior": "室外",
+    "day": "白天",
+    "night": "夜晚"
+  },
+  "folders": {
+    "new": "新建文件夹",
+    "rename": "重命名文件夹",
+    "delete": "删除文件夹",
+    "untitled": "未命名文件夹",
+    "namePlaceholder": "文件夹名称",
+    "cancel": "取消",
+    "create": "创建",
+    "save": "保存",
+    "deleteButton": "删除",
+    "moveTo": "移动到",
+    "rootDirectory": "根目录"
+  },
+  "common": {
+    "actions": {
+      "rename": "重命名",
+      "delete": "删除",
+      "cancel": "取消",
+      "save": "保存",
+      "create": "创建",
+      "move": "移动"
+    },
+    "viewpoint": "视角",
+    "generating": "生成中...",
+    "failed": "失败",
+    "count": "个"
+  },
+  "tooltip": {
+    "doubleClickCollapse": "双击收起子场景",
+    "doubleClickExpand": "双击展开子场景",
+    "doubleClickPreview": "双击查看大图"
+  }
+}

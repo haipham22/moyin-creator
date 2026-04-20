@@ -1,0 +1,411 @@
+{
+  "panel": {
+    "title": "Bảng Nhân vật",
+    "subtitle": "Quản lý thư viện nhân vật"
+  },
+  "actions": {
+    "add": "Thêm Nhân vật",
+    "edit": "Chỉnh sửa Nhân vật",
+    "delete": "Xóa Nhân vật",
+    "generate": "Tạo Nhân vật",
+    "batchGenerate": "Tạo Hàng loạt",
+    "import": "Nhập Nhân vật",
+    "export": "Xuất Nhân vật"
+  },
+  "character": {
+    "name": "Tên Nhân vật",
+    "description": "Mô tả",
+    "appearance": "Ngoại hình",
+    "personality": "Tính cách",
+    "role": "Vai trò",
+    "importance": "Sự quan trọng"
+  },
+  "gallery": {
+    "prompt": {
+      "deleteChar": "Bạn có chắc muốn xóa nhân vật \"{{name}}\" không?"
+    },
+    "success": {
+      "deletedChar": "Đã xóa nhân vật",
+      "moved": "Đã di chuyển nhân vật"
+    },
+    "foldersTitle": "Thư mục",
+    "charactersTitle": "Nhân vật ({{count}})",
+    "zoomTitle": "Nhấp đúp chuột để phóng to",
+    "notGenerated": "Chưa tạo",
+    "noDescription": "Không có mô tả",
+    "empty": {
+      "0": "C",
+      "1": "h",
+      "2": "ư",
+      "3": "a",
+      "4": " ",
+      "5": "c",
+      "6": "ó",
+      "7": " ",
+      "8": "n",
+      "9": "h",
+      "10": "â",
+      "11": "n",
+      "12": " ",
+      "13": "v",
+      "14": "ậ",
+      "15": "t",
+      "16": " ",
+      "17": "n",
+      "18": "à",
+      "19": "o",
+      "noMatch": "Không tìm thấy nhân vật nào phù hợp",
+      "noCharacters": "Chưa có nhân vật nào",
+      "useConsole": "Sử dụng bảng điều khiển bên trái để tạo nhân vật"
+    },
+    "contextMenu": {
+      "moveTo": "Chuyển đến",
+      "root": "Thư mục gốc"
+    },
+    "title": "Thư viện Nhân vật",
+    "emptyHint": "Tạo hoặc nhập nhân vật để bắt đầu",
+    "breadcrumb": "Thư viện Nhân vật",
+    "searchPlaceholder": "Tìm kiếm nhân vật...",
+    "newFolder": "Mới",
+    "thisEpisode": "Tập này",
+    "allEpisodes": "Tất cả các tập"
+  },
+  "generation": {
+    "actions": {
+      "copyData": "Sao chép dữ liệu",
+      "copySuccess": "Đã sao chép vào bộ nhớ tạm"
+    },
+    "calibration": {
+      "layer6": "⑥ Kiểu tóc",
+      "hairStyle": "Kiểu tóc",
+      "hairlineDetails": "Chi tiết đường chân tóc",
+      "negativePromptLabel": "Từ khóa phủ định",
+      "avoidPlaceholder": "Các yếu tố cần tránh, phân cách bằng dấu phẩy",
+      "styleExclusionPlaceholder": "Loại trừ phong cách, phân cách bằng dấu phẩy",
+      "visualPromptLabel": "Gợi ý hình ảnh ({{lang}}, dùng trực tiếp sau khi sửa)",
+      "visualPromptPlaceholder": "Gợi ý {{lang}}",
+      "title": "Thông tin căn chỉnh AI",
+      "modified": "Đã sửa",
+      "calibrated": "Đã căn chỉnh",
+      "layer1": "① Cấu trúc xương",
+      "faceShape": "Khuôn mặt",
+      "jawline": "Quai hàm",
+      "cheekbones": "Gò má",
+      "layer2": "② Ngũ quan",
+      "eyeShape": "Mắt",
+      "noseShape": "Mũi",
+      "lipShape": "Môi",
+      "eyeDetails": "Chi tiết mắt",
+      "layer3": "③ Đặc điểm nhận dạng (Neo mạnh nhất)",
+      "uniqueMarks": "Đặc điểm, phân cách bằng dấu phẩy",
+      "layer4": "④ Màu sắc (Mã Hex)",
+      "colors": {
+        "iris": "Mắt",
+        "hair": "Tóc",
+        "skin": "Da",
+        "lips": "Môi"
+      },
+      "layer5": "⑤ Bề mặt da",
+      "skinTexture": "Mô tả chất da"
+    },
+    "form": {
+      "styleLabel": "Phong cách hình ảnh",
+      "referenceImages": "Ảnh tham khảo",
+      "upload": "Tải lên",
+      "sheetElementsLabel": "Nội dung tờ mẫu",
+      "generating": "Đang tạo...",
+      "generateBtn": "Tạo hình nhân vật",
+      "nameLabel": "Tên nhân vật",
+      "namePlaceholder": "Ví dụ: John, Doraemon",
+      "genderLabel": "Giới tính",
+      "selectPlaceholder": "Chọn",
+      "ageLabel": "Độ tuổi",
+      "personalityLabel": "Tính cách",
+      "personalityPlaceholder": "Vui vẻ, dũng cảm...",
+      "descLabel": "Mô tả nhân vật",
+      "descPlaceholder": "Mô tả chi tiết ngoại hình..."
+    },
+    "consoleTitle": "Bảng tạo nhân vật",
+    "error": {
+      "missingName": "Vui lòng nhập tên nhân vật"
+    },
+    "title": "Tạo Nhân vật",
+    "prompt": "Mô tả Nhân vật",
+    "style": "Phong cách Visual",
+    "generate": "Tạo",
+    "regenerate": "Tạo lại",
+    "generating": "Đang tạo..."
+  },
+  "roles": {
+    "protagonist": "Nhân vật chính",
+    "antagonist": "Nhân vật phản diện",
+    "supporting": "Nhân vật phụ",
+    "extra": "Diễn viên quần chúng"
+  },
+  "gender": {
+    "male": "Nam",
+    "female": "Nữ",
+    "other": "Khác"
+  },
+  "age": {
+    "child": "Trẻ em",
+    "teen": "Thanh thiếu niên",
+    "youngAdult": "Người lớn trẻ",
+    "adult": "Người lớn",
+    "senior": "Người cao tuổi"
+  },
+  "sheet": {
+    "threeView": "Ba Góc nhìn",
+    "expressions": "Biểu cảm",
+    "proportions": "Tỷ lệ",
+    "poses": "Tư thế"
+  },
+  "filters": {
+    "all": "Tất cả Nhân vật",
+    "main": "Nhân vật chính",
+    "supporting": "Nhân vật phụ",
+    "extras": "Diễn viên quần chúng"
+  },
+  "folders": {
+    "error": {
+      "missingName": "Vui lòng nhập tên thư mục"
+    },
+    "success": {
+      "created": "Đã tạo thư mục",
+      "renamed": "Đã đổi tên thư mục",
+      "deleted": "Đã xóa thư mục"
+    },
+    "prompt": {
+      "delete": "Bạn có chắc muốn xóa thư mục này không? Các nhân vật bên trong sẽ được chuyển lên thư mục cha."
+    },
+    "new": "Thư mục Mới",
+    "rename": "Đổi tên Thư mục",
+    "delete": "Xóa Thư mục",
+    "untitled": "Thư mục Chưa đặt tên",
+    "namePlaceholder": "Tên thư mục",
+    "cancel": "Hủy",
+    "create": "Tạo",
+    "save": "Lưu",
+    "deleteButton": "Xóa"
+  },
+  "common": {
+    "actions": {
+      "rename": "Đổi tên",
+      "delete": "Xóa",
+      "cancel": "Hủy",
+      "save": "Lưu",
+      "create": "Tạo"
+    }
+  },
+  "stats": {
+    "notGenerated": "Chưa tạo",
+    "views": "{{count}} Góc nhìn",
+    "views_plural": "{{count}} Góc nhìn",
+    "wardrobe": "Tủ đồ",
+    "variations": "{{count}} Biến thể",
+    "variations_plural": "{{count}} Biến thể"
+  },
+  "views": {
+    "title": "Góc nhìn",
+    "front": "Trực diện",
+    "side": "Bên hông",
+    "back": "Phía sau",
+    "threeQuarter": "Góc 3/4"
+  },
+  "wardrobe": {
+    "error": {
+      "maxRefLimit": "Cho phép tối đa {{max}} hình ảnh tham khảo",
+      "fileSizeLimit": "{{name}} vượt quá giới hạn 5MB",
+      "missingName": "Vui lòng nhập tên tùy biến",
+      "missingBaseImage": "Vui lòng tạo chân dung cơ sở trước để duy trì sự thống nhất",
+      "generationFailed": "Tạo thất bại: {{msg}}",
+      "saveFailed": "Lưu thất bại"
+    },
+    "success": {
+      "added": "Đã thêm tùy biến",
+      "addedPreset": "Đã thêm tùy biến \"{{name}}\"",
+      "deleted": "Đã xóa tùy biến",
+      "generated": "Đã tạo ảnh, vui lòng xem trước và xác nhận",
+      "saved": "Đã lưu tủ đồ vào máy!"
+    },
+    "prompt": {
+      "delete": "Bạn có chắc muốn xóa tùy biến \"{{name}}\" này không?"
+    },
+    "loading": {
+      "saving": "Đang lưu hình ảnh vào máy..."
+    },
+    "mediaName": "Tủ-đồ-{{charName}}-{{varName}}",
+    "preview": {
+      "title": "Xem trước Tùy biến - {{name}}",
+      "desc": "Xác nhận hình ảnh có được không, lưu lại nếu như hài lòng",
+      "badge": "Xem trước"
+    },
+    "actions": {
+      "save": "Lưu",
+      "regenerate": "Tạo lại",
+      "discard": "Hủy và quay lại",
+      "generating": "Đang tạo...",
+      "generate": "Tạo ảnh",
+      "addCustom": "Thêm tùy trường",
+      "close": "Đóng"
+    },
+    "main": {
+      "title": "Tủ đồ của {{name}}",
+      "desc": "Quản lý tùy biến của các nhân vật khác nhau. AI sẽ duy trì các đặc điểm khuôn mặt nhất quán."
+    },
+    "baseData": {
+      "badge": "Chân dung cơ sở",
+      "noTraits": "Chưa có mô tả hình ảnh",
+      "warning": "⚠ Vui lòng tạo hình ảnh cơ sở trước, tủ quần áo cần làm chân dung để bắt đầu."
+    },
+    "existing": {
+      "title": "Tùy biến sẵn có ({{count}})",
+      "zoomTitle": "Nhấp đúp chuột để phóng to",
+      "refBadge": "Tham khảo"
+    },
+    "presets": {
+      "title": "Thêm nhanh"
+    },
+    "presetNames": {
+      "casual": "Trang phục hàng ngày",
+      "formal": "Trang phục chỉnh tề",
+      "combat": "Thời trang chiến đấu",
+      "sleepwear": "Quần áo ngủ",
+      "sportswear": "Quần áo thể thao",
+      "injured": "Bị thương",
+      "rainy": "Mặc đồ mưa",
+      "winter": "Quần áo mùa đông"
+    },
+    "form": {
+      "title": "Thêm tùy biến mới",
+      "nameLabel": "Tên tùy chỉnh *",
+      "namePlaceholder": "Ví dụ: Áo cưới, áo phông mùa hè, áo dài...",
+      "refsLabel": "Hình tham khảo trang phục (Tùy chọn, tối đa {{max}})",
+      "refsDesc": "Tải đồ lên cho nhân vật mặc trên, AI sẽ gắn lại cho phù hợp.",
+      "uploadBtn": "Tải lên",
+      "promptLabel": "Lệnh mô tả hình ảnh (Tùy chọn)",
+      "promptPlaceholder": "Mô tả chi tiết đồ, ví dụ:\n- áo cưới ren trắng, vòng đầu có hoa\n- elegant white lace wedding dress...",
+      "promptDesc": "Hỗ trợ tiếng Anh và tiếng Việt. Nếu có ảnh tham khảo, chỉ cần gõ vắn tắt vài chi tiết nhỏ.",
+      "addBtn": "Thêm Tùy biến",
+      "cancelBtn": "Hủy"
+    },
+    "tips": {
+      "t1": "💡 Tính năng dựa vào hình ảnh chân dung để tạo mặt, v.v...",
+      "t2": "💡 Nếu tạo được bằng hình ảnh thêm, AI sẽ cố gắng kết hợp tốt nhất.",
+      "t3": "💡 Rất khuyến khích tạo khuôn mặt cơ bản để có đồ tủ mới cho sau này."
+    }
+  },
+  "contextMenu": {
+    "rename": "Đổi tên",
+    "copyName": "Sao chép tên",
+    "manageWardrobe": "Quản lý tủ đồ",
+    "delete": "Xóa nhân vật"
+  },
+  "detail": {
+    "placeholder": "Chọn một nhân vật để xem chi tiết",
+    "prompt": {
+      "delete": "Bạn có chắc chắn muốn xóa nhân vật \"{{name}}\" không?"
+    },
+    "success": {
+      "nameUpdate": "Đã cập nhật tên",
+      "delete": "Đã xóa nhân vật",
+      "notesUpdate": "Đã cập nhật ghi chú",
+      "tagAdd": "Đã thêm thẻ",
+      "export": "Đã xuất thành công {{name}}.png"
+    },
+    "error": {
+      "export": "Xuất thất bại"
+    },
+    "hints": {
+      "doubleClickView": "Nhấp đúp để xem toàn bộ hình ảnh"
+    },
+    "sections": {
+      "info": "Thông tin nhân vật",
+      "description": "Mô tả",
+      "visualTraits": "Đặc điểm nhận dạng",
+      "notes": "Ghi chú nhân vật",
+      "tags": "Thẻ nhân vật",
+      "references": "Hình ảnh tham khảo"
+    },
+    "placeholders": {
+      "notes": "Thêm ghi chú liên quan đến cốt truyện...",
+      "clickEdit": "Nhấp vào chỉnh sửa để thêm ghi chú...",
+      "addTag": "Thêm thẻ..."
+    },
+    "references": {
+      "imageAlt": "Hình ảnh tham khảo {{index}}"
+    },
+    "actions": {
+      "wardrobe": "Tủ đồ ({{count}})",
+      "exportView": "Xuất Chế độ xem hiện tại",
+      "delete": "Xóa nhân vật"
+    },
+    "tips": {
+      "dragToDirector": "💡 Kéo hình ảnh nhân vật vào bảng Đạo diễn AI để sử dụng"
+    }
+  },
+  "generator": {
+    "error": {
+      "missingDesc": "Vui lòng nhập mô tả nhân vật",
+      "missingSelection": "Vui lòng chọn ít nhất một nội dung",
+      "generationFailed": "Tạo thất bại: {{msg}}",
+      "saveFailed": "Lưu thất bại"
+    },
+    "success": {
+      "descSaved": "Đã lưu mô tả",
+      "generated": "Đã tạo hình ảnh, vui lòng xem trước và xác nhận",
+      "saved": "Bảng nhân vật đã được lưu vào máy!"
+    },
+    "loading": {
+      "saving": "Đang lưu hình ảnh vào máy..."
+    },
+    "mediaName": "Nhân-vật-{{name}}",
+    "preview": {
+      "title": "Xem trước Bảng nhân vật",
+      "pending": "Chờ duyệt",
+      "badge": "Xem trước",
+      "saveBtn": "Lưu Bảng",
+      "regenerateBtn": "Tạo lại",
+      "discardBtn": "Hủy và quay lại",
+      "viewPrompt": "Xem Lời nhắc tạo"
+    },
+    "main": {
+      "title": "Tạo Bảng nhân vật",
+      "generating": "Đang tạo...",
+      "savedBadge": "Đã lưu"
+    },
+    "form": {
+      "descLabel": "Mô tả nhân vật (dùng cho AI)",
+      "descPlaceholder": "Mô tả chi tiết ngoại hình, ví dụ: Một chú mèo con màu cam lớn, mắt xanh nhạt...",
+      "contentLabel": "Nội dung bảng",
+      "btnGenerating": "Đang tạo Bảng nhân vật...",
+      "btnRegenerate": "Tạo lại Bảng",
+      "btnGenerate": "Tạo Bảng nhân vật",
+      "refsLabel": "Hình ảnh tham khảo",
+      "refsAlt": "Hình tham khảo {{index}}",
+      "refsDesc": "AI sẽ tham khảo các hình ảnh này để tạo ra bảng nhân vật"
+    },
+    "elements": {
+      "three-view": {
+        "label": "Ba góc nhìn",
+        "desc": "Cấu trúc mặt trước, góc nghiêng và mặt sau"
+      },
+      "expressions": {
+        "label": "Biểu cảm",
+        "desc": "Nhiều biểu cảm khuôn mặt khác nhau"
+      },
+      "proportions": {
+        "label": "Tỷ lệ",
+        "desc": "Tỷ lệ cơ thể, tỷ lệ đầu với thân"
+      },
+      "poses": {
+        "label": "Tư thế",
+        "desc": "Các tư thế hoạt động phổ biến"
+      }
+    },
+    "tips": {
+      "t1": "💡 Sau khi tạo, bạn có thể xem trước và xác nhận biểu đồ trước khi lưu",
+      "t2": "💡 Bạn có thể kéo và thả nhân vật đã lưu vào bảng điều khiển Đạo diễn AI"
+    }
+  }
+}

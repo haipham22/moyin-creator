@@ -1,0 +1,30 @@
+{
+  "panel": {
+    "title": "Bảng S-Class",
+    "subtitle": "Tính năng và công cụ AI nâng cao"
+  },
+  "actions": {
+    "analyze": "Phân tích",
+    "process": "Xử lý",
+    "export": "Xuất Kết quả",
+    "reset": "Đặt lại"
+  },
+  "features": {
+    "title": "Tính năng Nâng cao",
+    "sceneAnalysis": "Phân tích Cảnh",
+    "characterTracking": "Theo dõi Nhân vật",
+    "styleTransfer": "Chuyển giao Phong cách"
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "quality": "Chất lượng",
+    "speed": "Tốc độ Xử lý",
+    "advanced": "Tùy chọn Nâng cao"
+  },
+  "status": {
+    "ready": "Sẵn sàng",
+    "processing": "Đang xử lý...",
+    "complete": "Hoàn thành",
+    "failed": "Thất bại"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "general": {
+    "unknown": "发生未知错误",
+    "network": "网络错误。请检查您的连接。",
+    "timeout": "请求超时。请重试。",
+    "unauthorized": "未授权。请检查您的凭据。"
+  },
+  "api": {
+    "missingKey": "缺少API密钥",
+    "invalidKey": "API密钥无效",
+    "quotaExceeded": "API配额已超出",
+    "rateLimit": "超出速率限制。请稍后重试。"
+  },
+  "file": {
+    "notFound": "文件未找到",
+    "invalidFormat": "文件格式无效",
+    "uploadFailed": "文件上传失败",
+    "saveFailed": "文件保存失败"
+  },
+  "project": {
+    "loadFailed": "项目加载失败",
+    "saveFailed": "项目保存失败",
+    "corrupted": "项目文件已损坏"
+  },
+  "generation": {
+    "failed": "生成失败",
+    "cancelled": "生成已取消",
+    "timeout": "生成超时"
+  },
+  "validation": {
+    "required": "此字段为必填项",
+    "invalid": "输入无效",
+    "tooShort": "太短",
+    "tooLong": "太长"
+  }
+}

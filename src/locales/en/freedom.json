@@ -1,0 +1,33 @@
+{
+  "panel": {
+    "title": "Freedom Panel",
+    "subtitle": "Creative freedom workspace"
+  },
+  "actions": {
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "duplicate": "Duplicate",
+    "arrange": "Arrange"
+  },
+  "workspace": {
+    "title": "Workspace",
+    "canvas": "Canvas",
+    "timeline": "Timeline",
+    "layers": "Layers"
+  },
+  "tools": {
+    "select": "Select",
+    "draw": "Draw",
+    "text": "Text",
+    "shape": "Shape",
+    "image": "Image"
+  },
+  "properties": {
+    "title": "Properties",
+    "position": "Position",
+    "size": "Size",
+    "rotation": "Rotation",
+    "opacity": "Opacity"
+  }
+}

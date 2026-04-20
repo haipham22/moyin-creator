@@ -1,0 +1,246 @@
+{
+  "panel": {
+    "title": "Bảng Kịch bản",
+    "subtitle": "Phân tích và quản lý kịch bản của bạn"
+  },
+  "mode": {
+    "import": "Nhập",
+    "create": "Tạo"
+  },
+  "input": {
+    "placeholder": "Nhập nội dung kịch bản tại đây...",
+    "label": "Nội dung Kịch bản",
+    "clear": "Xóa Kịch bản",
+    "import": "Nhập Kịch bản",
+    "create": "Tạo từ Ý tưởng",
+    "pasteScript": "Dán kịch bản hoàn chỉnh (bao gồm tóm tắt, tiểu sử nhân vật, nội dung các tập)",
+    "supportedFormats": "Định dạng được hỗ trợ:\n• Tập X (đánh dấu tập)\n• **1-1 Ngày Địa điểm** (tiêu đề cảnh)\n• Nhân vật: Nhân vật A, Nhân vật B\n• Tên nhân vật: (hành động) lời thoại\n• △Mô tả hành động\n• [Phụ đề][Hồi tưởng] v.v.",
+    "importSuccess": "✓ Nhập thành công! Nhấp vào tên tập trong bảng bên phải để tạo góc quay",
+    "missingTitles": "⚠ {{count}} tập thiếu tiêu đề, có thể sử dụng hiệu chỉnh AI để tạo",
+    "importFailed": "Nhập thất bại: {{error}}",
+    "processing": "Đang xử lý...",
+    "secondPassCalibration": "🔄 Hiệu chỉnh lần 2...",
+    "ideaPlaceholder": "Ví dụ: Một câu chuyện ấm áp về một lập trình viên hướng nội gặp một cô gái vui vẻ tại quán cà phê...",
+    "generating": "Đang tạo...",
+    "aiGenerate": "AI Tạo Kịch bản",
+    "generatedScript": "Kịch bản đã tạo (có thể chỉnh sửa)",
+    "nextSteps": "✨ Kịch bản đã tạo, bước tiếp theo",
+    "nextStepScenes": "Chọn cảnh trong bảng giữa → Nhấp 'Đi đến Thư viện Cảnh' trong bảng phải để tạo nền",
+    "nextStepCharacters": "Chọn nhân vật → Nhấp 'Đi đến Thư viện Nhân vật' trong bảng phải để tạo ngoại hình",
+    "nextStepShots": "Chọn góc quay → Nhấp 'Đi đến Đạo diễn AI' trong bảng phải để tạo video"
+  },
+  "settings": {
+    "scriptLanguage": "Ngôn ngữ Kịch bản",
+    "promptLanguage": "Ngôn ngữ Prompt",
+    "chinese": "Tiếng Trung",
+    "japanese": "Tiếng Nhật",
+    "sceneCount": "Số lượng Cảnh (tùy chọn)",
+    "shotCount": "Số lượng Góc quay (tùy chọn)",
+    "visualStyle": "Phong cách Thị giác",
+    "visualStyleDesc": "Phong cách này sẽ được sử dụng để tạo mô tả thị giác trong quá trình hiệu chỉnh góc quay AI",
+    "duration": "Thời lượng",
+    "style": "Phong cách",
+    "auto": "Tự động",
+    "custom": "Tùy chỉnh...",
+    "cancel": "Hủy",
+    "promptLanguageDesc": "Kiểm soát hiệu chỉnh AI để tạo prompt Trung/Anh, mặc định chỉ Trung giảm áp lực tạo"
+  },
+  "language": {
+    "chineseOnly": "Chỉ Tiếng Trung",
+    "englishOnly": "Chỉ Tiếng Anh",
+    "chineseEnglish": "Trung + Anh",
+    "auto": "Tự động"
+  },
+  "duration": {
+    "1min": "1 phút",
+    "2min": "2 phút",
+    "3min": "3 phút"
+  },
+  "sceneCount": {
+    "1": "1 cảnh",
+    "2": "2 cảnh",
+    "3": "3 cảnh",
+    "4": "4 cảnh",
+    "5": "5 cảnh",
+    "6": "6 cảnh",
+    "8": "8 cảnh",
+    "10": "10 cảnh"
+  },
+  "shotCount": {
+    "3": "3 góc quay",
+    "4": "4 góc quay",
+    "5": "5 góc quay",
+    "6": "6 góc quay",
+    "8": "8 góc quay",
+    "10": "10 góc quay",
+    "12": "12 góc quay"
+  },
+  "steps": {
+    "importScript": "Nhập Kịch bản",
+    "titleCalibration": "Hiệu chỉnh Tiêu đề AI",
+    "synopsisGeneration": "Tạo Tóm tắt AI",
+    "shotCalibration": "Hiệu chỉnh Góc quay AI",
+    "characterCalibration": "Hiệu chỉnh Nhân vật AI",
+    "sceneCalibration": "Hiệu chỉnh Cảnh AI",
+    "secondPass": "Lần 2"
+  },
+  "api": {
+    "notConfigured": "Chưa cấu hình API",
+    "configureApiKey": "Vui lòng cấu hình khóa API trong cài đặt"
+  },
+  "buttons": {
+    "importing": "Đang nhập...",
+    "importFullScript": "Nhập Kịch bản Hoàn chỉnh",
+    "aiCalibrating": "Đang hiệu chỉnh AI...",
+    "aiCalibrate": "Hiệu chỉnh AI (tạo {{count}} tiêu đề tập)",
+    "generatingSynopsis": "Đang tạo tóm tắt...",
+    "generateSynopsis": "Tạo Tóm tắt ({{count}} tập thiếu)",
+    "regenerateSynopsis": "Tạo lại Tóm tắt",
+    "parsing": "Đang phân tích...",
+    "aiParse": "AI Phân tích Kịch bản"
+  },
+  "shotList": {
+    "shotImageGenerated": "Góc quay {{index}} tạo hình ảnh hoàn thành",
+    "shotImageFailed": "Góc quay {{index}} tạo thất bại: {{error}}",
+    "generateImagesFirst": "Vui lòng tạo hình ảnh trước",
+    "shotVideoGenerated": "Góc quay {{index}} tạo video hoàn thành",
+    "shotVideoFailed": "Góc quay {{index}} tạo video thất bại: {{error}}",
+    "allImagesGenerated": "Tất cả góc quay đã tạo hình ảnh",
+    "generating": "Đang tạo {{completed}}/{{total}}",
+    "batchComplete": "Tạo hàng loạt hoàn thành: {{completed}}/{{total}}",
+    "generatingImages": "Đang tạo...",
+    "batchGenerateImages": "Tạo Hình ảnh Hàng loạt",
+    "shot": "Góc quay {{index}}",
+    "regenerateImage": "Tạo lại",
+    "generateImage": "Tạo Hình ảnh",
+    "regenerateVideo": "Tạo lại",
+    "generateVideo": "Tạo Video",
+    "selectStyle": "Chọn Phong cách",
+    "defaultStyle": "Ngoại hình Mặc định",
+    "noOtherStyles": "Không có phong cách nào khác",
+    "imagesCompleted": "Hình ảnh: {{imagesCompleted}}/{{total}} · Video: {{videosCompleted}}/{{total}}"
+  },
+  "export": {
+    "title": "Xuất Gói Tài liệu",
+    "description": "Có thể được sử dụng trong phần mềm chỉnh sửa video như Jianying, PR, v.v.",
+    "totalShots": "Tổng Góc quay",
+    "imagesReady": "Hình ảnh Sẵn sàng",
+    "videosReady": "Video Sẵn sàng",
+    "exportImages": "Xuất Hình ảnh",
+    "exportVideos": "Xuất Video",
+    "folderStructure": "Cấu trúc thư mục: images/, videos/, manifest.json",
+    "includesMetadata": "Bao gồm tệp metadata manifest.json",
+    "exporting": "Đang xuất...",
+    "selectFolder": "Chọn thư mục để xuất",
+    "noMaterials": "Vui lòng tạo hình ảnh hoặc video góc quay trước",
+    "noExportableMaterials": "Không có tài liệu nào để xuất",
+    "preparingExport": "Đang chuẩn bị xuất...",
+    "exportComplete": "Xuất hoàn thành!",
+    "exportFailed": "Xuất thất bại: {{error}}",
+    "preparingDownload": "Đang chuẩn bị tải xuống...",
+    "downloadComplete": "Tải xuống hoàn thành!",
+    "downloadFailed": "Tải xuống thất bại: {{error}}"
+  },
+  "shotBreakdown": {
+    "noShots": "Chưa có góc quay nào",
+    "parseScriptFirst": "Phân tích kịch bản sau đó nhấp 'Tạo Danh sách Góc quay'",
+    "scene": "Cảnh {{index}}",
+    "shot": "Góc quay {{index}}",
+    "imageGenerated": "Đã tạo hình ảnh",
+    "videoGenerated": "Đã tạo video"
+  },
+  "propertyPanel": {
+    "status": {
+      "pending": "Chưa bắt đầu",
+      "inProgress": "Đang thực hiện",
+      "completed": "Hoàn thành"
+    },
+    "sceneInfo": "Thông tin Cảnh",
+    "location": "Địa điểm: {{location}}",
+    "time": "Thời gian: {{time}}",
+    "atmosphere": "Bầu không khí: {{atmosphere}}",
+    "sceneDesign": "Thiết kế Cảnh",
+    "visualDescription": "Mô tả Thị giác",
+    "architectureStyle": "Phong cách Kiến trúc",
+    "lightingDesign": "Thiết kế Ánh sáng",
+    "colorPalette": "Bảng màu",
+    "eraDetails": "Chi tiết Thời đại",
+    "keyProps": "Đạo cụ Chính",
+    "spatialLayout": "Bố cục Không gian"
+  },
+  "episode": {
+    "title": "Các Tập",
+    "add": "Thêm Tập",
+    "edit": "Chỉnh sửa Tập",
+    "delete": "Xóa Tập",
+    "structure": "Cấu trúc Tập",
+    "autoComplete": "Tự động Hoàn thiện Cấu trúc",
+    "detail": "Chi tiết Tập",
+    "shots": "Góc quay Tập",
+    "sceneShots": "Góc quay Cảnh"
+  },
+  "scene": {
+    "title": "Cảnh",
+    "add": "Thêm Cảnh",
+    "expand": "Mở rộng Tất cả",
+    "collapse": "Thu gọn Tất cả",
+    "calibrate": "Hiệu chỉnh Cảnh",
+    "calibrating": "Đang hiệu chỉnh...",
+    "detail": "Chi tiết Cảnh",
+    "basicInfo": "Thông tin Cơ bản",
+    "location": "Địa điểm",
+    "time": "Thời gian",
+    "atmosphere": "Bầu không khí",
+    "design": "Thiết kế Cảnh",
+    "visualPrompt": "Mô tả Thị giác",
+    "architectureStyle": "Phong cách Kiến trúc",
+    "lightingDesign": "Thiết kế Ánh sáng",
+    "colorPalette": "Bảng màu",
+    "eraDetails": "Chi tiết Thời đại",
+    "keyProps": "Đạo cụ Chính",
+    "spatialLayout": "Bố cục Không gian"
+  },
+  "shot": {
+    "title": "Góc quay",
+    "type": "Loại Góc quay",
+    "duration": "Thời lượng",
+    "camera": "Góc Máy quay",
+    "generate": "Tạo Góc quay",
+    "regenerate": "Tạo lại Góc quay",
+    "calibrate": "Hiệu chỉnh Góc quay"
+  },
+  "character": {
+    "title": "Nhân vật",
+    "extract": "Trích xuất Nhân vật",
+    "calibrate": "Hiệu chỉnh Nhân vật",
+    "sortByImportance": "Sắp xếp theo Quan trọng"
+  },
+  "actions": {
+    "parse": "Phân tích Kịch bản",
+    "generate": "Tạo",
+    "export": "Xuất Metadata",
+    "sync": "Đồng bộ đến Sê-ri"
+  },
+  "status": {
+    "parsing": "Đang phân tích kịch bản...",
+    "generating": "Đang tạo góc quay...",
+    "calibrating": "Đang hiệu chỉnh...",
+    "complete": "Hoàn thành",
+    "failed": "Thất bại"
+  },
+  "messages": {
+    "structureComplete": "Cấu trúc hoàn thành: đã phân tích {{count}} cảnh",
+    "shotsGenerated": "Đã tạo {{count}} góc quay",
+    "charactersExtracted": "Đã trích xuất {{count}} nhân vật",
+    "enterScriptContent": "Vui lòng nhập nội dung kịch bản",
+    "enterStoryIdea": "Vui lòng nhập ý tưởng câu chuyện",
+    "shotGenerationComplete": "Tạo góc quay tập {{episode}} hoàn thành! {{count}} góc quay đã tạo",
+    "allShotsGenerated": "Tạo góc quay tất cả {{count}} tập hoàn thành!",
+    "titleCalibrationComplete": "Hiệu chỉnh hoàn thành! Đã tạo tiêu đề cho {{count}} tập",
+    "shotCalibrationComplete": "Hiệu chỉnh góc quay hoàn thành! Đã tối ưu hóa {{calibrated}}/{{total}} góc quay",
+    "sceneCalibrationComplete": "Hiệu chỉnh cảnh hoàn thành!",
+    "synopsisGenerationComplete": "Tạo tóm tắt hoàn thành! Đã tạo tóm tắt cho {{count}} tập",
+    "episodeSceneCalibrationComplete": "Hiệu chỉnh cảnh tập {{episode}} hoàn thành!",
+    "characterCreationComplete": "Tạo nhân vật đa giai đoạn hoàn thành! Đã tạo {{stageCount}} nhân vật giai đoạn cho {{characterCount}} nhân vật"
+  }
+}

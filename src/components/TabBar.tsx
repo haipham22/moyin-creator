@@ -3,6 +3,7 @@
 // Commercial licensing available. See COMMERCIAL_LICENSE.md.
 import { mainNavItems, bottomNavItems, Tab, useMediaPanelStore } from "@/stores/media-panel-store";
 import { useThemeStore } from "@/stores/theme-store";
+import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils";
 import {
   Tooltip,
@@ -13,6 +14,7 @@ import {
 import { ChevronLeft, LayoutDashboard, Settings, Sun, Moon, HelpCircle } from "lucide-react";
 
 export function TabBar() {
+  const { t } = useTranslation();
   const { activeTab, inProject, setActiveTab, setInProject } = useMediaPanelStore();
   const { theme, toggleTheme } = useThemeStore();
 
@@ -40,10 +42,10 @@ export function TabBar() {
                   )}
                 >
                   <LayoutDashboard className="h-5 w-5 mb-0.5" />
-                  <span className="text-[9px]">项目</span>
+                  <span className="text-[9px]">{t('common.navigation.project', {defaultValue: '项目'})}</span>
                 </button>
               </TooltipTrigger>
-              <TooltipContent side="right">项目仪表盘</TooltipContent>
+              <TooltipContent side="right">{t('common.tooltips.dashboard', {defaultValue: '项目仪表盘'})}</TooltipContent>
             </Tooltip>
           </TooltipProvider>
         </nav>
@@ -59,10 +61,10 @@ export function TabBar() {
                   className="w-full flex flex-col items-center py-2 text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <HelpCircle className="h-4 w-4" />
-                  <span className="text-[8px]">帮助</span>
+                  <span className="text-[8px]">{t('common.navigation.help', {defaultValue: '帮助'})}</span>
                 </a>
               </TooltipTrigger>
-              <TooltipContent side="right">使用帮助</TooltipContent>
+              <TooltipContent side="right">{t('common.tooltips.help', {defaultValue: '使用帮助'})}</TooltipContent>
             </Tooltip>
           </TooltipProvider>
           <TooltipProvider delayDuration={300}>
@@ -76,10 +78,10 @@ export function TabBar() {
                   )}
                 >
                   <Settings className="h-4 w-4" />
-                  <span className="text-[8px]">设置</span>
+                  <span className="text-[8px]">{t('common.navigation.settings', {defaultValue: '设置'})}</span>
                 </button>
               </TooltipTrigger>
-              <TooltipContent side="right">系统设置</TooltipContent>
+              <TooltipContent side="right">{t('common.tooltips.settings', {defaultValue: '系统设置'})}</TooltipContent>
             </Tooltip>
           </TooltipProvider>
           {/* Theme Toggle */}
@@ -91,11 +93,11 @@ export function TabBar() {
                   className="w-full flex flex-col items-center py-2 text-muted-foreground hover:text-foreground transition-colors"
                 >
                   {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-                  <span className="text-[8px]">{theme === "dark" ? "浅色" : "深色"}</span>
+                  <span className="text-[8px]">{t('common.theme.' + (theme === "dark" ? "light" : "dark"), {defaultValue: theme === "dark" ? "浅色" : "深色"})}</span>
                 </button>
               </TooltipTrigger>
               <TooltipContent side="right">
-                {theme === "dark" ? "切换到浅色模式" : "切换到深色模式"}
+                {t('common.theme.switchTo' + (theme === "dark" ? "Light" : "Dark"), {defaultValue: theme === "dark" ? "切换到浅色模式" : "切换到深色模式"})}
               </TooltipContent>
             </Tooltip>
           </TooltipProvider>
@@ -122,7 +124,7 @@ export function TabBar() {
                 <ChevronLeft className="h-4 w-4" />
               </button>
             </TooltipTrigger>
-            <TooltipContent side="right">返回项目列表</TooltipContent>
+            <TooltipContent side="right">{t('common.tooltips.backToProjects', {defaultValue: '返回项目列表'})}</TooltipContent>
           </Tooltip>
         </TooltipProvider>
       </div>
@@ -147,11 +149,11 @@ export function TabBar() {
                     )}
                   >
                     <Icon className="h-5 w-5 mb-0.5" />
-                    <span className="text-[9px]">{item.label}</span>
+                    <span className="text-[9px]">{t(item.label)}</span>
                   </button>
                 </TooltipTrigger>
                 <TooltipContent side="right">
-                  {item.label}{item.phase ? ` (Phase ${item.phase})` : ""}
+                  {t(item.label)}{item.phase ? ` (Phase ${item.phase})` : ""}
                 </TooltipContent>
               </Tooltip>
             </TooltipProvider>
@@ -171,10 +173,10 @@ export function TabBar() {
                 className="w-full flex flex-col items-center py-2 text-muted-foreground hover:text-foreground transition-colors"
               >
                 <HelpCircle className="h-4 w-4" />
-                <span className="text-[8px]">帮助</span>
+                <span className="text-[8px]">{t('common.navigation.help', {defaultValue: '帮助'})}</span>
               </a>
             </TooltipTrigger>
-            <TooltipContent side="right">使用帮助</TooltipContent>
+            <TooltipContent side="right">{t('common.tooltips.help', {defaultValue: '使用帮助'})}</TooltipContent>
           </Tooltip>
         </TooltipProvider>
         {bottomNavItems.map((item) => {
@@ -193,10 +195,10 @@ export function TabBar() {
                     )}
                   >
                     <Icon className="h-4 w-4" />
-                    <span className="text-[8px]">{item.label}</span>
+                    <span className="text-[8px]">{t(item.label)}</span>
                   </button>
                 </TooltipTrigger>
-                <TooltipContent side="right">{item.label}</TooltipContent>
+                <TooltipContent side="right">{t(item.label)}</TooltipContent>
               </Tooltip>
             </TooltipProvider>
           );
@@ -210,11 +212,11 @@ export function TabBar() {
                 className="w-full flex flex-col items-center py-2 text-muted-foreground hover:text-foreground transition-colors"
               >
                 {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-                <span className="text-[8px]">{theme === "dark" ? "浅色" : "深色"}</span>
+                <span className="text-[8px]">{t('common.theme.' + (theme === "dark" ? "light" : "dark"), {defaultValue: theme === "dark" ? "浅色" : "深色"})}</span>
               </button>
             </TooltipTrigger>
             <TooltipContent side="right">
-              {theme === "dark" ? "切换到浅色模式" : "切换到深色模式"}
+              {t('common.theme.switchTo' + (theme === "dark" ? "Light" : "Dark"), {defaultValue: theme === "dark" ? "切换到浅色模式" : "切换到深色模式"})}
             </TooltipContent>
           </Tooltip>
         </TooltipProvider>

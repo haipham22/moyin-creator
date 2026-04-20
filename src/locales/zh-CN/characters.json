@@ -1,0 +1,395 @@
+{
+  "panel": {
+    "title": "角色面板",
+    "subtitle": "管理角色库"
+  },
+  "actions": {
+    "add": "添加角色",
+    "edit": "编辑角色",
+    "delete": "删除角色",
+    "generate": "生成角色",
+    "batchGenerate": "批量生成",
+    "import": "导入角色",
+    "export": "导出角色"
+  },
+  "character": {
+    "name": "角色名称",
+    "description": "描述",
+    "appearance": "外貌",
+    "personality": "性格",
+    "role": "角色类型",
+    "importance": "重要性"
+  },
+  "gallery": {
+    "prompt": {
+      "deleteChar": "确定要删除角色 \"{{name}}\" 吗？"
+    },
+    "success": {
+      "deletedChar": "角色已删除",
+      "moved": "角色已移动"
+    },
+    "foldersTitle": "文件夹",
+    "charactersTitle": "角色 ({{count}})",
+    "zoomTitle": "双击查看大图",
+    "notGenerated": "未生成",
+    "noDescription": "暂无描述",
+    "empty": {
+      "0": "暂",
+      "1": "无",
+      "2": "角",
+      "3": "色",
+      "noMatch": "没有找到匹配的角色",
+      "noCharacters": "还没有角色",
+      "useConsole": "使用左侧控制台创建角色"
+    },
+    "contextMenu": {
+      "moveTo": "移动到",
+      "root": "根目录"
+    },
+    "title": "角色库",
+    "emptyHint": "生成或导入角色以开始使用",
+    "breadcrumb": "角色库",
+    "searchPlaceholder": "搜索角色...",
+    "newFolder": "新建",
+    "thisEpisode": "本集",
+    "allEpisodes": "全剧"
+  },
+  "generation": {
+    "actions": {
+      "copyData": "复制角色数据",
+      "copySuccess": "角色数据已复制到剪贴板"
+    },
+    "calibration": {
+      "layer6": "⑥ 发型锚点层",
+      "hairStyle": "发型",
+      "hairlineDetails": "发际线细节",
+      "negativePromptLabel": "负面提示词",
+      "avoidPlaceholder": "避免元素，用逗号分隔",
+      "styleExclusionPlaceholder": "风格排除，用逗号分隔",
+      "visualPromptLabel": "视觉提示词（{{lang}}，修改后直接用于生成）",
+      "visualPromptPlaceholder": "{{lang}}提示词",
+      "title": "AI 校准信息",
+      "modified": "已修改",
+      "calibrated": "已校准",
+      "layer1": "① 骨相层",
+      "faceShape": "脸型",
+      "jawline": "下颂",
+      "cheekbones": "颚骨",
+      "layer2": "② 五官层",
+      "eyeShape": "眼型",
+      "noseShape": "鼻型",
+      "lipShape": "唇型",
+      "eyeDetails": "眼部细节",
+      "layer3": "③ 辨识标记层（最强锚点）",
+      "uniqueMarks": "特征标记，用逗号分隔",
+      "layer4": "④ 色彩锚点层（Hex色值）",
+      "colors": {
+        "iris": "瞳",
+        "hair": "发",
+        "skin": "肤",
+        "lips": "唇"
+      },
+      "layer5": "⑤ 皮肤纹理层",
+      "skinTexture": "皮肤纹理描述"
+    },
+    "form": {
+      "styleLabel": "视觉风格",
+      "referenceImages": "参考图片",
+      "upload": "上传",
+      "sheetElementsLabel": "生成内容",
+      "generating": "生成中...",
+      "generateBtn": "生成设定图",
+      "nameLabel": "角色名称",
+      "namePlaceholder": "例如：小明、机器猫",
+      "genderLabel": "性别",
+      "selectPlaceholder": "选择",
+      "ageLabel": "年龄段",
+      "personalityLabel": "性格特征",
+      "personalityPlaceholder": "开朗、勇敢...",
+      "descLabel": "角色描述",
+      "descPlaceholder": "详细描述角色外观..."
+    },
+    "consoleTitle": "生成控制台",
+    "error": {
+      "missingName": "请输入角色名称"
+    },
+    "title": "角色生成",
+    "prompt": "角色描述",
+    "style": "视觉风格",
+    "generate": "生成",
+    "regenerate": "重新生成",
+    "generating": "正在生成..."
+  },
+  "roles": {
+    "protagonist": "主角",
+    "antagonist": "反派",
+    "supporting": "配角",
+    "extra": "群众演员"
+  },
+  "gender": {
+    "male": "男",
+    "female": "女",
+    "other": "其他"
+  },
+  "age": {
+    "child": "儿童",
+    "teen": "青少年",
+    "youngAdult": "青年",
+    "adult": "中年",
+    "senior": "老年"
+  },
+  "sheet": {
+    "threeView": "三视图",
+    "expressions": "表情设定",
+    "proportions": "比例设定",
+    "poses": "动作设定"
+  },
+  "filters": {
+    "all": "全部角色",
+    "main": "主要角色",
+    "supporting": "配角",
+    "extras": "群众演员"
+  },
+  "folders": {
+    "error": {
+      "missingName": "请输入文件夹名称"
+    },
+    "success": {
+      "created": "文件夹已创建",
+      "renamed": "文件夹已重命名",
+      "deleted": "文件夹已删除"
+    },
+    "prompt": {
+      "delete": "确定要删除此文件夹吗？文件夹内的角色将移动到上级目录。"
+    },
+    "new": "新建文件夹",
+    "rename": "重命名文件夹",
+    "delete": "删除文件夹",
+    "untitled": "未命名文件夹",
+    "namePlaceholder": "文件夹名称",
+    "cancel": "取消",
+    "create": "创建",
+    "save": "保存",
+    "deleteButton": "删除"
+  },
+  "common": {
+    "actions": {
+      "rename": "重命名",
+      "delete": "删除",
+      "cancel": "取消",
+      "save": "保存",
+      "create": "创建"
+    }
+  },
+  "stats": {
+    "notGenerated": "未生成",
+    "views": "{{count}} 视图",
+    "views_plural": "{{count}} 视图",
+    "wardrobe": "衣橱",
+    "variations": "{{count}} 变体",
+    "variations_plural": "{{count}} 变体"
+  },
+  "views": {
+    "title": "角色视图",
+    "front": "正面",
+    "side": "侧面",
+    "back": "背面",
+    "threeQuarter": "四分之三"
+  },
+  "wardrobe": {
+    "error": {
+      "maxRefLimit": "最多上传 {{max}} 张参考图",
+      "fileSizeLimit": "{{name}} 超过 5MB 限制",
+      "missingName": "请输入变体名称",
+      "missingBaseImage": "请先生成角色基础定妆照，以保持一致性",
+      "generationFailed": "生成失败: {{msg}}",
+      "saveFailed": "保存失败"
+    },
+    "success": {
+      "added": "变体已添加",
+      "addedPreset": "已添加 \"{{name}}\" 变体",
+      "deleted": "变体已删除",
+      "generated": "变体图片生成完成，请预览确认",
+      "saved": "变体图片已保存到本地！"
+    },
+    "prompt": {
+      "delete": "确定要删除变体 \"{{name}}\" 吗？"
+    },
+    "loading": {
+      "saving": "正在保存图片到本地..."
+    },
+    "mediaName": "衣橱-{{charName}}-{{varName}}",
+    "preview": {
+      "title": "预览变体图片 - {{name}}",
+      "desc": "确认图片是否满意，满意则保存",
+      "badge": "预览"
+    },
+    "actions": {
+      "save": "保存",
+      "regenerate": "重新生成",
+      "discard": "放弃并返回",
+      "generating": "生成中...",
+      "generate": "生成图片",
+      "addCustom": "添加自定义变体",
+      "close": "关闭"
+    },
+    "main": {
+      "title": "{{name}} 的衣橱",
+      "desc": "管理角色的不同造型变体，AI 生成时将保持面部特征一致"
+    },
+    "baseData": {
+      "badge": "基础定妆照",
+      "noTraits": "未设置视觉描述",
+      "warning": "⚠ 请先生成角色基础图片，衣橱变体需要基础定妆照作为参考"
+    },
+    "existing": {
+      "title": "已有变体 ({{count}})",
+      "zoomTitle": "双击放大查看",
+      "refBadge": "参考"
+    },
+    "presets": {
+      "title": "快速添加"
+    },
+    "presetNames": {
+      "casual": "日常装",
+      "formal": "正装",
+      "combat": "战斗装",
+      "sleepwear": "睡衣",
+      "sportswear": "运动装",
+      "injured": "受伤状态",
+      "rainy": "雨天装扮",
+      "winter": "冬装"
+    },
+    "form": {
+      "title": "添加自定义变体",
+      "nameLabel": "变体名称 *",
+      "namePlaceholder": "如：婚纱、披风装、校服、古风汉服",
+      "refsLabel": "服装参考图（可选，最多 {{max}} 张）",
+      "refsDesc": "上传想要角色穿的衣服/造型照片，AI 会将角色融合到该服装中",
+      "uploadBtn": "上传",
+      "promptLabel": "视觉描述（可选）",
+      "promptPlaceholder": "描述服装细节或整体造型，如：\\n- 白色蕾丝婚纱，长拖尾，头戴花冠\\n- elegant white lace wedding dress, long train, floral headpiece",
+      "promptDesc": "可用中文或英文描述，支持混合。有参考图时可简短描述补充细节",
+      "addBtn": "添加变体",
+      "cancelBtn": "取消"
+    },
+    "tips": {
+      "t1": "💡 变体生成会参考角色基础定妆照，保持面部特征一致",
+      "t2": "💡 上传服装参考图可让 AI 更精准地生成目标造型",
+      "t3": "💡 建议先生成角色基础图片，再添加变体"
+    }
+  },
+  "contextMenu": {
+    "rename": "改名",
+    "copyName": "复制名称",
+    "manageWardrobe": "管理衣橱",
+    "delete": "删除角色"
+  },
+  "detail": {
+    "placeholder": "选择一个角色查看详情",
+    "prompt": {
+      "delete": "确定要删除角色 \"{{name}}\" 吗？"
+    },
+    "success": {
+      "nameUpdate": "名称已更新",
+      "delete": "角色已删除",
+      "notesUpdate": "备注已更新",
+      "tagAdd": "标签已添加",
+      "export": "{{name}}.png 导出成功"
+    },
+    "error": {
+      "export": "导出失败"
+    },
+    "hints": {
+      "doubleClickView": "双击查看完整图片"
+    },
+    "sections": {
+      "info": "角色信息",
+      "description": "描述",
+      "visualTraits": "视觉特征",
+      "notes": "角色备注",
+      "tags": "角色标签",
+      "references": "参考图片"
+    },
+    "placeholders": {
+      "notes": "添加剧情相关的备注...",
+      "clickEdit": "点击编辑添加备注...",
+      "addTag": "添加标签..."
+    },
+    "references": {
+      "imageAlt": "参考图 {{index}}"
+    },
+    "actions": {
+      "wardrobe": "衣橱 ({{count}})",
+      "exportView": "导出当前视图",
+      "delete": "删除角色"
+    },
+    "tips": {
+      "dragToDirector": "💡 拖拽角色图片到 AI 导演面板使用"
+    }
+  },
+  "generator": {
+    "error": {
+      "missingDesc": "请输入角色描述",
+      "missingSelection": "请至少选择一个内容",
+      "generationFailed": "生成失败: {{msg}}",
+      "saveFailed": "保存失败"
+    },
+    "success": {
+      "descSaved": "描述已保存",
+      "generated": "图片生成完成，请预览确认",
+      "saved": "角色设定图已保存到本地！"
+    },
+    "loading": {
+      "saving": "正在保存图片到本地..."
+    },
+    "mediaName": "角色-{{name}}",
+    "preview": {
+      "title": "预览角色设定图",
+      "pending": "待确认",
+      "badge": "预览",
+      "saveBtn": "保存设定图",
+      "regenerateBtn": "重新生成",
+      "discardBtn": "放弃并返回",
+      "viewPrompt": "查看生成提示词"
+    },
+    "main": {
+      "title": "生成角色设定图",
+      "generating": "生成中...",
+      "savedBadge": "已保存"
+    },
+    "form": {
+      "descLabel": "角色描述（用于AI生成）",
+      "descPlaceholder": "详细描述角色外观，例如：一只橙色的小猫，有大大的蓝色眼睛，毛茸茸的尾巴，戴着红色铃铛项圈...",
+      "contentLabel": "设定图内容",
+      "btnGenerating": "正在生成角色设定图...",
+      "btnRegenerate": "重新生成设定图",
+      "btnGenerate": "生成角色设定图",
+      "refsLabel": "参考图片",
+      "refsAlt": "参考图 {{index}}",
+      "refsDesc": "AI将参考这些图片生成角色设定图"
+    },
+    "elements": {
+      "three-view": {
+        "label": "三视图",
+        "desc": "正面、侧面、背面三视图结构"
+      },
+      "expressions": {
+        "label": "表情设定",
+        "desc": "多种面部表情展示"
+      },
+      "proportions": {
+        "label": "比例设定",
+        "desc": "身体比例、头身比参考"
+      },
+      "poses": {
+        "label": "动作设定",
+        "desc": "各种常见动作姿势"
+      }
+    },
+    "tips": {
+      "t1": "💡 生成后可预览确认，满意再保存",
+      "t2": "💡 保存的角色可拖拽到 AI 导演面板使用"
+    }
+  }
+}

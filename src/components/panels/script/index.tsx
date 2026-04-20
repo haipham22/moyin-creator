@@ -12,6 +12,7 @@
  */
 
 import { useState, useCallback, useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import {
   useScriptStore,
   useActiveScriptProject,
@@ -91,6 +92,7 @@ import {
 } from "@/components/ui/alert-dialog";
 
 export function ScriptView() {
+  const { t } = useTranslation();
   const { activeProjectId } = useProjectStore();
   const scriptProject = useActiveScriptProject();
   const {
@@ -472,7 +474,7 @@ export function ScriptView() {
         toast.error(`AI 视角分析未执行：${result.viewpointSkippedReason || '未知原因'}`);
       }
       
-      toast.success(`第 ${episodeIndex} 集分镜生成完成！共 ${result.shots.length} 个分镜`);
+      toast.success(t('script.messages.shotGenerationComplete', {defaultValue: '第 {{episode}} 集分镜生成完成！共 {{count}} 个分镜'}).replace('{{episode}}', episodeIndex.toString()).replace('{{count}}', result.shots.length.toString()));
       return result;
     } catch (error) {
       const err = error as Error;
@@ -486,7 +488,7 @@ export function ScriptView() {
   // 完整剧本导入
   const handleImportFullScript = useCallback(async (text: string) => {
     if (!text.trim()) {
-      toast.error("请输入剧本内容");
+      toast.error(t('script.messages.enterScriptContent', {defaultValue: '请输入剧本内容'}));
       return;
     }
 
@@ -1322,7 +1324,7 @@ export function ScriptView() {
   // AI分析用户输入，生成标准格式剧本，然后走导入流程
   const handleGenerateFromIdea = useCallback(async (idea: string) => {
     if (!idea.trim()) {
-      toast.error("请输入故事创意");
+      toast.error(t('script.messages.enterStoryIdea', {defaultValue: '请输入故事创意'}));
       return;
     }
 
@@ -1382,7 +1384,7 @@ export function ScriptView() {
   // Parse screenplay (AI解析)
   const handleParse = useCallback(async () => {
     if (!rawScript.trim()) {
-      toast.error("请输入剧本内容");
+      toast.error(t('script.messages.enterScriptContent', {defaultValue: '请输入剧本内容'}));
       return;
     }
 

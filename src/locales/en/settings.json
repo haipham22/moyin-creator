@@ -1,0 +1,191 @@
+{
+  "panel": {
+    "title": "Settings",
+    "subtitle": "Configure your application preferences"
+  },
+  "api": {
+    "title": "API Management",
+    "configured": "Configured",
+    "advanced": "Advanced Options",
+    "addProvider": "Add Provider",
+    "editProvider": "Edit Provider",
+    "deleteProvider": "Delete Provider",
+    "providerName": "Provider Name",
+    "apiKey": "API Key",
+    "baseUrl": "Base URL",
+    "enabled": "Enabled",
+    "concurrency": "Concurrency",
+    "addKey": "Add Key",
+    "removeKey": "Remove Key",
+    "providerList": "API Providers",
+    "noProviders": "No providers configured yet",
+    "noProvidersDesc": "Recommend using MemeFast API for 543+ models",
+    "getApiKey": "Get API Key",
+    "models": "Models",
+    "keys": "Keys",
+    "syncModels": "Sync model list",
+    "testConnection": "Test connection",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Confirm Delete",
+    "confirmDeleteDesc": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+    "cancel": "Cancel",
+    "baseUrlLabel": "Base URL:",
+    "apiKeyLabel": "API Key:",
+    "additionalKeys": "+{{count}} more",
+    "recommended": "Recommended",
+    "configuredBadge": "Configured"
+  },
+  "security": {
+    "title": "Security Notice",
+    "description": "All API Keys are stored locally in your browser. Never uploaded to any server. Supports multi-key rotation with automatic failover."
+  },
+  "memefast": {
+    "title": "MemeFast API",
+    "recommended": "Recommended",
+    "description": "543+ AI models all-in-one access, supporting GPT / Claude / Gemini / DeepSeek / Sora and more",
+    "getKey": "Get API Key",
+    "getKeyDesc": "Get key from MemeFast API",
+    "noKeyDesc": "No key configured yet",
+    "getConfigKey": "Configure API Key first"
+  },
+  "features": {
+    "title": "Feature Binding",
+    "bindToFeature": "Bind to Feature",
+    "selectFeature": "Select Feature"
+  },
+  "global": {
+    "title": "Global Settings",
+    "concurrencyLabel": "Concurrent Generation",
+    "concurrencyDesc": "Number of simultaneous generation tasks (can be higher with multiple keys, recommend not exceeding key count)"
+  },
+  "advanced": {
+    "title": "Advanced Generation Options",
+    "subtitle": "These options affect video generation behavior in the AI Director panel",
+    "reset": "Reset to Default",
+    "visualContinuity": {
+      "title": "Visual Continuity",
+      "description": "Automatically pass the last frame of the previous shot to the next shot as a reference image, maintaining visual style and character appearance consistency",
+      "recommendation": "Recommended · Suitable for continuous narrative and long video creation"
+    },
+    "resumeGeneration": {
+      "title": "Resume Generation",
+      "description": "Resume from where you left off after batch generation interruption, no need to start over",
+      "recommendation": "Recommended · Prevents progress loss from network interruption or API timeout"
+    },
+    "contentModeration": {
+      "title": "Content Moderation Tolerance",
+      "description": "Automatically skip sensitive content shots and continue generating other shots",
+      "recommendation": "Recommended · Prevents individual shot failure from interrupting the entire process"
+    },
+    "autoModelSwitch": {
+      "title": "Auto Model Switch",
+      "description": "First shot uses text-to-video (t2v), subsequent shots use image-to-video (i2v)",
+      "recommendation": "Default off · Requires multiple models configured"
+    },
+    "info": "These options affect video generation behavior in the AI Director panel. If you're unsure about an option, keep the default settings."
+  },
+  "imageHost": {
+    "title": "Image Hosting Configuration",
+    "subtitle": "Image hosting stores temporary images during video generation (such as frame extraction, frame transfer, etc.)",
+    "addHost": "Add",
+    "editHost": "Edit",
+    "deleteHost": "Delete",
+    "testConnection": "Test Connection",
+    "noProviders": "No image hosting configuration",
+    "configured": "Configured",
+    "notConfigured": "Not Configured",
+    "guestUpload": "Guest upload (no key required)",
+    "keys": "{{count}} keys",
+    "enabled": "Enabled",
+    "info": "Image hosting stores temporary images during video generation, mainly for the 'Visual Continuity' feature. Without image hosting, cross-shot frame transfer will be limited. Enabling multiple image hosts will use them in rotation, automatically switching on failure.",
+    "defaultInfo": "SCDN image hosting is enabled by default, no need to fill KEY; ImgBB defaults to disabled, enable and test availability manually if needed."
+  },
+  "storage": {
+    "title": "Storage Settings",
+    "subtitle": "Set resource sharing policies, storage location and cache management",
+    "desktopOnly": "Storage settings are only available in the desktop version.",
+    "resourceSharing": {
+      "title": "Resource Sharing",
+      "shareCharacters": "Share character library across projects",
+      "shareCharactersDesc": "When disabled, only visible to current project",
+      "shareScenes": "Share scene library across projects",
+      "shareScenesDesc": "When disabled, only visible to current project",
+      "shareMedia": "Share media library across projects",
+      "shareMediaDesc": "When disabled, only visible to current project"
+    },
+    "storageLocation": {
+      "title": "Storage Location",
+      "dataLocation": "Data storage location (includes projects and media)",
+      "defaultLocation": "Default location",
+      "select": "Select",
+      "export": "Export",
+      "import": "Import",
+      "warning": "⚠️ Changing location will move existing data to new directory (automatically creates projects/ and media/ subdirectories)"
+    },
+    "dataRecovery": {
+      "title": "Data Recovery",
+      "description": "After switching devices or reinstalling the system, point to the existing data directory to restore all configurations and projects",
+      "selectDirectory": "Point to existing data directory",
+      "hint": "💡 Select the data directory containing projects/ and media/ subdirectories, restart the application after operation."
+    },
+    "cacheManagement": {
+      "title": "Cache Management",
+      "cacheSize": "Cache size",
+      "calculating": "Calculating...",
+      "refresh": "Refresh",
+      "clear": "Clear",
+      "autoClean": "Auto clean",
+      "autoCleanDesc": "Default off",
+      "cleanLabel": "Clean",
+      "cleanBefore": "Cache files older than {{days}} days"
+    },
+    "appUpdate": {
+      "title": "App Update",
+      "currentVersion": "Current version",
+      "checkUpdate": "Check for Updates",
+      "autoCheck": "Auto check for updates on startup",
+      "autoCheckDesc": "When enabled, the desktop version will automatically check the remote version list on startup and prompt for new versions",
+      "ignoredVersion": "Ignored version",
+      "restoreReminder": "Restore reminder",
+      "desktopOnly": "This feature is only available in the desktop packaged version."
+    }
+  },
+  "messages": {
+    "providerDeleted": "Provider deleted",
+    "providerConfigured": "{{name}} configured",
+    "imageHostDeleted": "Image host deleted",
+    "configureApiKey": "Please configure API Key first",
+    "syncSuccess": "Synced {{count}} models",
+    "syncFailed": "Model sync failed: {{error}}",
+    "testSuccess": "Connection test successful",
+    "testFailed": "Connection test failed ({{status}})",
+    "testError": "Connection test failed, please check network",
+    "imageHostTestSuccess": "Image host {{name}} connection test successful",
+    "storageDesktopOnly": "Please use this feature in the desktop application",
+    "storageUpdated": "Storage location updated, refreshing...",
+    "storageMoveFailed": "Move failed: {{error}}",
+    "exportSuccess": "Data exported",
+    "exportFailed": "Export failed: {{error}}",
+    "importConfirm": "Import will overwrite current data, continue?",
+    "importSuccess": "Data imported, refreshing...",
+    "importFailed": "Import failed: {{error}}",
+    "invalidDataDir": "Invalid data directory",
+    "dataDirConfirm": "Detected {{projectCount}} project files, {{mediaCount}} media files.\n\nPoint to this directory? Restart recommended after operation.",
+    "dataLinked": "Pointed to data directory, refreshing...",
+    "dataLinkFailed": "Operation failed: {{error}}",
+    "cacheCleared": "Cache cleared",
+    "cacheClearFailed": "Clear failed: {{error}}",
+    "checkUpdateFailed": "Check for updates failed: {{error}}",
+    "alreadyLatest": "Already on the latest version v{{version}}",
+    "ignoredVersionCleared": "Update reminder restored"
+  },
+  "toasts": {
+    "memefastDefaultApplied": "Auto-applied memefast default bindings",
+    "syncedModels": "Auto-synced {{count}} models"
+  },
+  "about": {
+    "title": "Moyin Creator",
+    "version": "v{{version}} · AI-powered anime video creation tool"
+  }
+}

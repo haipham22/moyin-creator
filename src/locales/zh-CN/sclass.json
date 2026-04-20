@@ -1,0 +1,30 @@
+{
+  "panel": {
+    "title": "S级面板",
+    "subtitle": "高级AI功能和工具"
+  },
+  "actions": {
+    "analyze": "分析",
+    "process": "处理",
+    "export": "导出结果",
+    "reset": "重置"
+  },
+  "features": {
+    "title": "高级功能",
+    "sceneAnalysis": "场景分析",
+    "characterTracking": "角色跟踪",
+    "styleTransfer": "风格迁移"
+  },
+  "settings": {
+    "title": "设置",
+    "quality": "质量",
+    "speed": "处理速度",
+    "advanced": "高级选项"
+  },
+  "status": {
+    "ready": "就绪",
+    "processing": "处理中...",
+    "complete": "完成",
+    "failed": "失败"
+  }
+}

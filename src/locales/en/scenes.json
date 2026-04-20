@@ -1,0 +1,80 @@
+{
+  "panel": {
+    "title": "Scenes Panel",
+    "subtitle": "Manage scene gallery and generation"
+  },
+  "actions": {
+    "add": "Add Scene",
+    "edit": "Edit Scene",
+    "delete": "Delete Scene",
+    "generate": "Generate Scene",
+    "batchGenerate": "Batch Generate",
+    "regenerate": "Regenerate Scene"
+  },
+  "scene": {
+    "name": "Scene Name",
+    "description": "Scene Description",
+    "location": "Location",
+    "timeOfDay": "Time of Day",
+    "weather": "Weather",
+    "mood": "Mood"
+  },
+  "gallery": {
+    "title": "Scene Gallery",
+    "empty": "No scenes yet",
+    "emptyHint": "Generate scenes to get started",
+    "breadcrumb": "Scene Library",
+    "searchPlaceholder": "Search scenes...",
+    "newFolder": "New",
+    "thisEpisode": "This Episode",
+    "allEpisodes": "All Episodes",
+    "folders": "Folders"
+  },
+  "generation": {
+    "title": "Scene Generation",
+    "prompt": "Scene Description",
+    "style": "Art Style",
+    "generate": "Generate",
+    "regenerate": "Regenerate",
+    "generating": "Generating..."
+  },
+  "filters": {
+    "all": "All Scenes",
+    "interior": "Interior",
+    "exterior": "Exterior",
+    "day": "Day",
+    "night": "Night"
+  },
+  "folders": {
+    "new": "New Folder",
+    "rename": "Rename Folder",
+    "delete": "Delete Folder",
+    "untitled": "Untitled Folder",
+    "namePlaceholder": "Folder name",
+    "cancel": "Cancel",
+    "create": "Create",
+    "save": "Save",
+    "deleteButton": "Delete",
+    "moveTo": "Move to",
+    "rootDirectory": "Root Directory"
+  },
+  "common": {
+    "actions": {
+      "rename": "Rename",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "save": "Save",
+      "create": "Create",
+      "move": "Move"
+    },
+    "viewpoint": "Viewpoint",
+    "generating": "Generating...",
+    "failed": "Failed",
+    "count": "items"
+  },
+  "tooltip": {
+    "doubleClickCollapse": "Double click to collapse sub-scenes",
+    "doubleClickExpand": "Double click to expand sub-scenes",
+    "doubleClickPreview": "Double click to view large image"
+  }
+}

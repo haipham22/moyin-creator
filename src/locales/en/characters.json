@@ -1,0 +1,408 @@
+{
+  "panel": {
+    "title": "Characters Panel",
+    "subtitle": "Manage your character library"
+  },
+  "actions": {
+    "add": "Add Character",
+    "edit": "Edit Character",
+    "delete": "Delete Character",
+    "generate": "Generate Character",
+    "batchGenerate": "Batch Generate",
+    "import": "Import Characters",
+    "export": "Export Characters"
+  },
+  "character": {
+    "name": "Character Name",
+    "description": "Description",
+    "appearance": "Appearance",
+    "personality": "Personality",
+    "role": "Role",
+    "importance": "Importance"
+  },
+  "gallery": {
+    "prompt": {
+      "deleteChar": "Are you sure you want to delete character \"{{name}}\"?"
+    },
+    "success": {
+      "deletedChar": "Character deleted",
+      "moved": "Character moved"
+    },
+    "foldersTitle": "Folders",
+    "charactersTitle": "Characters ({{count}})",
+    "zoomTitle": "Double click to view large image",
+    "notGenerated": "Not generated",
+    "noDescription": "No description",
+    "empty": {
+      "0": "N",
+      "1": "o",
+      "2": " ",
+      "3": "c",
+      "4": "h",
+      "5": "a",
+      "6": "r",
+      "7": "a",
+      "8": "c",
+      "9": "t",
+      "10": "e",
+      "11": "r",
+      "12": "s",
+      "13": " ",
+      "14": "y",
+      "15": "e",
+      "16": "t",
+      "noMatch": "No characters matched",
+      "noCharacters": "No characters yet",
+      "useConsole": "Use the left panel to create a character"
+    },
+    "contextMenu": {
+      "moveTo": "Move to",
+      "root": "Root Directory"
+    },
+    "title": "Character Gallery",
+    "emptyHint": "Generate or import characters to get started",
+    "breadcrumb": "Character Library",
+    "searchPlaceholder": "Search characters...",
+    "newFolder": "New",
+    "thisEpisode": "This Episode",
+    "allEpisodes": "All Episodes"
+  },
+  "generation": {
+    "actions": {
+      "copyData": "Copy Character Data",
+      "copySuccess": "Character data copied to clipboard"
+    },
+    "calibration": {
+      "layer6": "⑥ Hair Style",
+      "hairStyle": "Hair style",
+      "hairlineDetails": "Hairline details",
+      "negativePromptLabel": "Negative Prompt",
+      "avoidPlaceholder": "Elements to avoid, separated by commas",
+      "styleExclusionPlaceholder": "Style exclusions, separated by commas",
+      "visualPromptLabel": "Visual Prompt ({{lang}}, used directly after modifying)",
+      "visualPromptPlaceholder": "{{lang}} Prompt",
+      "title": "AI Calibration Info",
+      "modified": "Modified",
+      "calibrated": "Calibrated",
+      "layer1": "① Bone Structure",
+      "faceShape": "Face shape",
+      "jawline": "Jawline",
+      "cheekbones": "Cheekbones",
+      "layer2": "② Facial Features",
+      "eyeShape": "Eye shape",
+      "noseShape": "Nose shape",
+      "lipShape": "Lip shape",
+      "eyeDetails": "Eye details",
+      "layer3": "③ Identification Marks (Strongest Anchors)",
+      "uniqueMarks": "Marks, separated by commas",
+      "layer4": "④ Color Anchors (Hex)",
+      "colors": {
+        "iris": "Eye",
+        "hair": "Hair",
+        "skin": "Skin",
+        "lips": "Lip"
+      },
+      "layer5": "⑤ Skin Texture",
+      "skinTexture": "Skin texture"
+    },
+    "form": {
+      "styleLabel": "Visual Style",
+      "referenceImages": "Reference Images",
+      "upload": "Upload",
+      "sheetElementsLabel": "Sheet Content",
+      "generating": "Generating...",
+      "generateBtn": "Generate Profile",
+      "nameLabel": "Character Name",
+      "namePlaceholder": "e.g. John, Doraemon",
+      "genderLabel": "Gender",
+      "selectPlaceholder": "Select",
+      "ageLabel": "Age",
+      "personalityLabel": "Personality",
+      "personalityPlaceholder": "Cheerful, brave...",
+      "descLabel": "Description",
+      "descPlaceholder": "Describe character appearance in detail..."
+    },
+    "consoleTitle": "Generation Console",
+    "error": {
+      "missingName": "Please enter character name"
+    },
+    "title": "Character Generation",
+    "prompt": "Character Description",
+    "style": "Visual Style",
+    "generate": "Generate",
+    "regenerate": "Regenerate",
+    "generating": "Generating..."
+  },
+  "roles": {
+    "protagonist": "Protagonist",
+    "antagonist": "Antagonist",
+    "supporting": "Supporting",
+    "extra": "Extra"
+  },
+  "gender": {
+    "male": "Male",
+    "female": "Female",
+    "other": "Other"
+  },
+  "age": {
+    "child": "Child",
+    "teen": "Teenager",
+    "youngAdult": "Young Adult",
+    "adult": "Adult",
+    "senior": "Senior"
+  },
+  "sheet": {
+    "threeView": "Three View",
+    "expressions": "Expressions",
+    "proportions": "Proportions",
+    "poses": "Poses"
+  },
+  "filters": {
+    "all": "All Characters",
+    "main": "Main Characters",
+    "supporting": "Supporting Characters",
+    "extras": "Extras"
+  },
+  "folders": {
+    "error": {
+      "missingName": "Please enter a folder name"
+    },
+    "success": {
+      "created": "Folder created",
+      "renamed": "Folder renamed",
+      "deleted": "Folder deleted"
+    },
+    "prompt": {
+      "delete": "Are you sure you want to delete this folder? Characters inside will be moved to the parent directory."
+    },
+    "new": "New Folder",
+    "rename": "Rename Folder",
+    "delete": "Delete Folder",
+    "untitled": "Untitled Folder",
+    "namePlaceholder": "Folder name",
+    "cancel": "Cancel",
+    "create": "Create",
+    "save": "Save",
+    "deleteButton": "Delete"
+  },
+  "common": {
+    "actions": {
+      "rename": "Rename",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "save": "Save",
+      "create": "Create"
+    }
+  },
+  "stats": {
+    "notGenerated": "Not Generated",
+    "views": "{{count}} View",
+    "views_plural": "{{count}} Views",
+    "wardrobe": "Wardrobe",
+    "variations": "{{count}} Variation",
+    "variations_plural": "{{count}} Variations"
+  },
+  "views": {
+    "title": "Character Views",
+    "front": "Front",
+    "side": "Side",
+    "back": "Back",
+    "threeQuarter": "3/4"
+  },
+  "wardrobe": {
+    "error": {
+      "maxRefLimit": "Maximum {{max}} reference images allowed",
+      "fileSizeLimit": "{{name}} exceeds 5MB limit",
+      "missingName": "Please enter a variation name",
+      "missingBaseImage": "Please generate character base portrait first to maintain consistency",
+      "generationFailed": "Generation failed: {{msg}}",
+      "saveFailed": "Save failed"
+    },
+    "success": {
+      "added": "Variation added",
+      "addedPreset": "Added \"{{name}}\" variation",
+      "deleted": "Variation deleted",
+      "generated": "Variation image generated, please preview and confirm",
+      "saved": "Variation image saved locally!"
+    },
+    "prompt": {
+      "delete": "Are you sure you want to delete variation \"{{name}}\"?"
+    },
+    "loading": {
+      "saving": "Saving image to local..."
+    },
+    "mediaName": "Wardrobe-{{charName}}-{{varName}}",
+    "preview": {
+      "title": "Preview Variation - {{name}}",
+      "desc": "Confirm if the image is satisfactory, save if satisfied",
+      "badge": "Preview"
+    },
+    "actions": {
+      "save": "Save",
+      "regenerate": "Regenerate",
+      "discard": "Discard and Return",
+      "generating": "Generating...",
+      "generate": "Generate Image",
+      "addCustom": "Add Custom Variation",
+      "close": "Close"
+    },
+    "main": {
+      "title": "{{name}}'s Wardrobe",
+      "desc": "Manage different character variations. AI generation will keep facial features consistent."
+    },
+    "baseData": {
+      "badge": "Base Portrait",
+      "noTraits": "No visual description set",
+      "warning": "⚠ Please generate character base image first, wardrobe variations require base portrait as reference"
+    },
+    "existing": {
+      "title": "Existing Variations ({{count}})",
+      "zoomTitle": "Double click to zoom",
+      "refBadge": "Ref"
+    },
+    "presets": {
+      "title": "Quick Add"
+    },
+    "presetNames": {
+      "casual": "Casual",
+      "formal": "Formal",
+      "combat": "Combat",
+      "sleepwear": "Sleepwear",
+      "sportswear": "Sportswear",
+      "injured": "Injured",
+      "rainy": "Rainy",
+      "winter": "Winter"
+    },
+    "form": {
+      "title": "Add Custom Variation",
+      "nameLabel": "Variation Name *",
+      "namePlaceholder": "e.g., Wedding Dress, Cape, School Uniform",
+      "refsLabel": "Clothing Reference (Optional, max {{max}})",
+      "refsDesc": "Upload clothing photo, AI will integrate the character into this outfit",
+      "uploadBtn": "Upload",
+      "promptLabel": "Visual Prompt (Optional)",
+      "promptPlaceholder": "Describe clothing details, e.g.\\n- white lace wedding dress, long train\\n- elegant white lace ...",
+      "promptDesc": "Can be described in English. If reference image is provided, brief detail is enough.",
+      "addBtn": "Add Variation",
+      "cancelBtn": "Cancel"
+    },
+    "tips": {
+      "t1": "💡 Generation references the base character portrait to keep face consistent",
+      "t2": "💡 Uploading clothing references allows AI to generate target shapes accurately",
+      "t3": "💡 Recommend generating character base image before adding variations"
+    }
+  },
+  "contextMenu": {
+    "rename": "Rename Character",
+    "copyName": "Copy Name",
+    "manageWardrobe": "Manage Wardrobe",
+    "delete": "Delete Character"
+  },
+  "detail": {
+    "placeholder": "Select a character to view details",
+    "prompt": {
+      "delete": "Are you sure you want to delete character \"{{name}}\"?"
+    },
+    "success": {
+      "nameUpdate": "Name updated",
+      "delete": "Character deleted",
+      "notesUpdate": "Notes updated",
+      "tagAdd": "Tag added",
+      "export": "{{name}}.png exported successfully"
+    },
+    "error": {
+      "export": "Export failed"
+    },
+    "hints": {
+      "doubleClickView": "Double click to view full image"
+    },
+    "sections": {
+      "info": "Character Info",
+      "description": "Description",
+      "visualTraits": "Visual Traits",
+      "notes": "Character Notes",
+      "tags": "Character Tags",
+      "references": "Reference Images"
+    },
+    "placeholders": {
+      "notes": "Add plot-related notes...",
+      "clickEdit": "Click edit to add notes...",
+      "addTag": "Add tag..."
+    },
+    "references": {
+      "imageAlt": "Reference image {{index}}"
+    },
+    "actions": {
+      "wardrobe": "Wardrobe ({{count}})",
+      "exportView": "Export Current View",
+      "delete": "Delete Character"
+    },
+    "tips": {
+      "dragToDirector": "💡 Drag character image to AI Director panel to use"
+    }
+  },
+  "generator": {
+    "error": {
+      "missingDesc": "Please enter character description",
+      "missingSelection": "Please select at least one content",
+      "generationFailed": "Generation failed: {{msg}}",
+      "saveFailed": "Save failed"
+    },
+    "success": {
+      "descSaved": "Description saved",
+      "generated": "Image generated, please preview and confirm",
+      "saved": "Character sheet saved locally!"
+    },
+    "loading": {
+      "saving": "Saving image to local..."
+    },
+    "mediaName": "Character-{{name}}",
+    "preview": {
+      "title": "Preview Character Sheet",
+      "pending": "Pending",
+      "badge": "Preview",
+      "saveBtn": "Save Sheet",
+      "regenerateBtn": "Regenerate",
+      "discardBtn": "Discard and Return",
+      "viewPrompt": "View Generation Prompt"
+    },
+    "main": {
+      "title": "Generate Character Sheet",
+      "generating": "Generating...",
+      "savedBadge": "Saved"
+    },
+    "form": {
+      "descLabel": "Character Description (for AI generation)",
+      "descPlaceholder": "Describe character layout in detail, e.g. An orange kitten with large blue eyes...",
+      "contentLabel": "Sheet Content",
+      "btnGenerating": "Generating Character Sheet...",
+      "btnRegenerate": "Regenerate Sheet",
+      "btnGenerate": "Generate Character Sheet",
+      "refsLabel": "Reference Images",
+      "refsAlt": "Ref image {{index}}",
+      "refsDesc": "AI will use these images as reference to generate the sheet"
+    },
+    "elements": {
+      "three-view": {
+        "label": "Three Views",
+        "desc": "Front, side, and back view structure"
+      },
+      "expressions": {
+        "label": "Expressions",
+        "desc": "Various facial expressions"
+      },
+      "proportions": {
+        "label": "Proportions",
+        "desc": "Body proportions, head-to-body ratio"
+      },
+      "poses": {
+        "label": "Poses",
+        "desc": "Common action poses"
+      }
+    },
+    "tips": {
+      "t1": "💡 After generation, you can preview and confirm before saving",
+      "t2": "💡 Saved characters can be dragged into AI Director panel"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "panel": {
+    "title": "剧本面板",
+    "subtitle": "解析和管理您的剧本"
+  },
+  "mode": {
+    "import": "导入",
+    "create": "创作"
+  },
+  "input": {
+    "placeholder": "在此输入您的剧本...",
+    "label": "剧本内容",
+    "clear": "清空剧本",
+    "import": "导入剧本",
+    "create": "从创意创作",
+    "pasteScript": "粘贴完整剧本（包含大纲、人物小传、各集内容）",
+    "supportedFormats": "支持的格式：\n• 第X集（集标记）\n• **1-1日 内 地点**（场景头）\n• 人物：角色A、角色B\n• 角色名：（动作）台词\n• △动作描写\n• 【字幕】【闪回】等",
+    "importSuccess": "✓ 导入成功！可在右侧点击集名生成分镜",
+    "missingTitles": "⚠ {{count}} 集缺少标题，可使用AI校准生成",
+    "importFailed": "导入失败：{{error}}",
+    "processing": "正在处理中...",
+    "secondPassCalibration": "🔄 二次校准中...",
+    "ideaPlaceholder": "例如：一个内向程序员在咖啡店邂逅开朗女孩的温暖故事...",
+    "generating": "生成中...",
+    "aiGenerate": "AI生成剧本",
+    "generatedScript": "生成的剧本（可编辑）",
+    "nextSteps": "✨ 剧本已生成，下一步",
+    "nextStepScenes": "在中栏选择场景 → 右栏点「去场景库生成背景」",
+    "nextStepCharacters": "选择角色 → 右栏点「去角色库生成形象」",
+    "nextStepShots": "选择分镜 → 右栏点「去AI导演生成视频」"
+  },
+  "settings": {
+    "scriptLanguage": "剧本语言",
+    "promptLanguage": "提示词语言",
+    "chinese": "中文",
+    "japanese": "日本語",
+    "sceneCount": "场景数量（可选）",
+    "shotCount": "分镜数量（可选）",
+    "visualStyle": "视觉风格",
+    "visualStyleDesc": "此风格将用于AI校准分镜时生成视觉描述",
+    "duration": "时长",
+    "style": "风格",
+    "auto": "自动",
+    "custom": "自定义...",
+    "cancel": "取消",
+    "promptLanguageDesc": "控制AI校准生成中/英文提示词，默认仅中文可减少生成压力"
+  },
+  "language": {
+    "chineseOnly": "仅中文",
+    "englishOnly": "仅英文",
+    "chineseEnglish": "中英文",
+    "auto": "自动"
+  },
+  "duration": {
+    "1min": "1分钟",
+    "2min": "2分钟",
+    "3min": "3分钟"
+  },
+  "sceneCount": {
+    "1": "1个场景",
+    "2": "2个场景",
+    "3": "3个场景",
+    "4": "4个场景",
+    "5": "5个场景",
+    "6": "6个场景",
+    "8": "8个场景",
+    "10": "10个场景"
+  },
+  "shotCount": {
+    "3": "3个分镜",
+    "4": "4个分镜",
+    "5": "5个分镜",
+    "6": "6个分镜",
+    "8": "8个分镜",
+    "10": "10个分镜",
+    "12": "12个分镜"
+  },
+  "steps": {
+    "importScript": "导入剧本",
+    "titleCalibration": "AI 标题校准",
+    "synopsisGeneration": "AI 大纲生成",
+    "shotCalibration": "AI 分镜校准",
+    "characterCalibration": "AI 角色校准",
+    "sceneCalibration": "AI 场景校准",
+    "secondPass": "二次"
+  },
+  "api": {
+    "notConfigured": "API 未配置",
+    "configureApiKey": "请在设置中配置API密钥"
+  },
+  "buttons": {
+    "importing": "导入中...",
+    "importFullScript": "导入完整剧本",
+    "aiCalibrating": "AI校准中...",
+    "aiCalibrate": "AI校准（生成{{count}}集标题）",
+    "generatingSynopsis": "生成大纲中...",
+    "generateSynopsis": "生成大纲（{{count}}集缺失）",
+    "regenerateSynopsis": "重新生成大纲",
+    "parsing": "解析中...",
+    "aiParse": "AI解析剧本"
+  },
+  "shotList": {
+    "shotImageGenerated": "镜头 {{index}} 图片生成完成",
+    "shotImageFailed": "镜头 {{index}} 生成失败: {{error}}",
+    "generateImagesFirst": "请先生成图片",
+    "shotVideoGenerated": "镜头 {{index}} 视频生成完成",
+    "shotVideoFailed": "镜头 {{index}} 视频生成失败: {{error}}",
+    "allImagesGenerated": "所有镜头已生成图片",
+    "generating": "正在生成 {{completed}}/{{total}}",
+    "batchComplete": "批量生成完成: {{completed}}/{{total}}",
+    "generatingImages": "生成中...",
+    "batchGenerateImages": "批量生成图片",
+    "shot": "镜头 {{index}}",
+    "regenerateImage": "重新生成",
+    "generateImage": "生成图片",
+    "regenerateVideo": "重新生成",
+    "generateVideo": "生成视频",
+    "selectStyle": "选择造型",
+    "defaultStyle": "默认形象",
+    "noOtherStyles": "暂无其他造型",
+    "imagesCompleted": "图片: {{imagesCompleted}}/{{total}} · 视频: {{videosCompleted}}/{{total}}"
+  },
+  "export": {
+    "title": "导出素材包",
+    "description": "可用于剪映、PR等视频编辑软件",
+    "totalShots": "总镜头",
+    "imagesReady": "图片就绪",
+    "videosReady": "视频就绪",
+    "exportImages": "导出图片",
+    "exportVideos": "导出视频",
+    "folderStructure": "文件夹结构: images/, videos/, manifest.json",
+    "includesMetadata": "包含 manifest.json 元数据文件",
+    "exporting": "导出中...",
+    "selectFolder": "选择文件夹导出",
+    "noMaterials": "请先生成镜头图片或视频",
+    "noExportableMaterials": "没有可导出的素材",
+    "preparingExport": "准备导出...",
+    "exportComplete": "导出完成！",
+    "exportFailed": "导出失败: {{error}}",
+    "preparingDownload": "准备下载...",
+    "downloadComplete": "下载完成！",
+    "downloadFailed": "下载失败: {{error}}"
+  },
+  "shotBreakdown": {
+    "noShots": "暂无分镜",
+    "parseScriptFirst": "解析剧本后点击\"生成分镜列表\"",
+    "scene": "场景 {{index}}",
+    "shot": "镜头 {{index}}",
+    "imageGenerated": "图片已生成",
+    "videoGenerated": "视频已生成"
+  },
+  "propertyPanel": {
+    "status": {
+      "pending": "未开始",
+      "inProgress": "进行中",
+      "completed": "已完成"
+    },
+    "sceneInfo": "场景信息",
+    "location": "地点：{{location}}",
+    "time": "时间：{{time}}",
+    "atmosphere": "氛围：{{atmosphere}}",
+    "sceneDesign": "场景设计",
+    "visualDescription": "视觉描述",
+    "architectureStyle": "建筑风格",
+    "lightingDesign": "光影设计",
+    "colorPalette": "色彩基调",
+    "eraDetails": "时代特征",
+    "keyProps": "关键道具",
+    "spatialLayout": "空间布局"
+  },
+  "episode": {
+    "title": "剧集",
+    "add": "添加剧集",
+    "edit": "编辑剧集",
+    "delete": "删除剧集",
+    "structure": "剧集结构",
+    "autoComplete": "自动完成结构",
+    "detail": "剧集详情",
+    "shots": "剧集分镜",
+    "sceneShots": "场景分镜"
+  },
+  "scene": {
+    "title": "场景",
+    "add": "添加场景",
+    "expand": "展开全部",
+    "collapse": "收起全部",
+    "calibrate": "校准场景",
+    "calibrating": "校准中...",
+    "detail": "场景详情",
+    "basicInfo": "基础信息",
+    "location": "地点",
+    "time": "时间",
+    "atmosphere": "氛围",
+    "design": "场景设计",
+    "visualPrompt": "视觉描述",
+    "architectureStyle": "建筑风格",
+    "lightingDesign": "光影设计",
+    "colorPalette": "色彩基调",
+    "eraDetails": "时代特征",
+    "keyProps": "关键道具",
+    "spatialLayout": "空间布局"
+  },
+  "shot": {
+    "title": "分镜",
+    "type": "分镜类型",
+    "duration": "时长",
+    "camera": "机位角度",
+    "generate": "生成分镜",
+    "regenerate": "重新生成分镜",
+    "calibrate": "校准分镜"
+  },
+  "character": {
+    "title": "角色",
+    "extract": "提取角色",
+    "calibrate": "校准角色",
+    "sortByImportance": "按重要性排序"
+  },
+  "actions": {
+    "parse": "解析剧本",
+    "generate": "生成",
+    "export": "导出元数据",
+    "sync": "同步到系列"
+  },
+  "status": {
+    "parsing": "解析剧本中...",
+    "generating": "生成分镜中...",
+    "calibrating": "校准中...",
+    "complete": "完成",
+    "failed": "失败"
+  },
+  "messages": {
+    "structureComplete": "结构完成：已解析 {{count}} 个场景",
+    "shotsGenerated": "已生成 {{count}} 个分镜",
+    "charactersExtracted": "已提取 {{count}} 个角色",
+    "enterScriptContent": "请输入剧本内容",
+    "enterStoryIdea": "请输入故事创意",
+    "shotGenerationComplete": "第{{episode}}集分镜生成完成！已生成 {{count}} 个分镜",
+    "allShotsGenerated": "全部 {{count}} 集分镜生成完成！",
+    "titleCalibrationComplete": "校准完成！已为 {{count}} 集生成标题",
+    "shotCalibrationComplete": "分镜校准完成！已优化 {{calibrated}}/{{total}} 个分镜",
+    "sceneCalibrationComplete": "场景校准完成！",
+    "synopsisGenerationComplete": "大纲生成完成！已为 {{count}} 集生成大纲",
+    "episodeSceneCalibrationComplete": "第{{episode}}集场景校准完成！",
+    "characterCreationComplete": "多阶段角色创建完成！已为 {{characterCount}} 个角色创建 {{stageCount}} 阶段形象"
+  }
+}

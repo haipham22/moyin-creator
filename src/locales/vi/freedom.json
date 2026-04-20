@@ -1,0 +1,33 @@
+{
+  "panel": {
+    "title": "Bảng Tự do Sáng tạo",
+    "subtitle": "Không gian làm việc sáng tạo tự do"
+  },
+  "actions": {
+    "create": "Tạo",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "duplicate": "Nhân bản",
+    "arrange": "Sắp xếp"
+  },
+  "workspace": {
+    "title": "Không gian làm việc",
+    "canvas": "Khung vẽ",
+    "timeline": "Dòng thời gian",
+    "layers": "Lớp"
+  },
+  "tools": {
+    "select": "Chọn",
+    "draw": "Vẽ",
+    "text": "Văn bản",
+    "shape": "Hình dạng",
+    "image": "Hình ảnh"
+  },
+  "properties": {
+    "title": "Thuộc tính",
+    "position": "Vị trí",
+    "size": "Kích thước",
+    "rotation": "Xoay",
+    "opacity": "Độ mờ"
+  }
+}

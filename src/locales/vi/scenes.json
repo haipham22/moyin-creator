@@ -1,0 +1,80 @@
+{
+  "panel": {
+    "title": "Bảng Cảnh",
+    "subtitle": "Quản lý thư viện cảnh và tạo cảnh"
+  },
+  "actions": {
+    "add": "Thêm Cảnh",
+    "edit": "Chỉnh sửa Cảnh",
+    "delete": "Xóa Cảnh",
+    "generate": "Tạo Cảnh",
+    "batchGenerate": "Tạo Hàng loạt",
+    "regenerate": "Tạo lại"
+  },
+  "scene": {
+    "name": "Tên Cảnh",
+    "description": "Mô tả Cảnh",
+    "location": "Địa điểm",
+    "timeOfDay": "Thời gian trong ngày",
+    "weather": "Thời tiết",
+    "mood": "Không khí"
+  },
+  "gallery": {
+    "title": "Thư viện Cảnh",
+    "empty": "Chưa có cảnh nào",
+    "emptyHint": "Tạo cảnh để bắt đầu",
+    "breadcrumb": "Thư viện Cảnh",
+    "searchPlaceholder": "Tìm kiếm cảnh...",
+    "newFolder": "Mới",
+    "thisEpisode": "Tập này",
+    "allEpisodes": "Tất cả các tập",
+    "folders": "Thư mục"
+  },
+  "generation": {
+    "title": "Tạo Cảnh",
+    "prompt": "Mô tả Cảnh",
+    "style": "Phong cách Nghệ thuật",
+    "generate": "Tạo",
+    "regenerate": "Tạo lại",
+    "generating": "Đang tạo..."
+  },
+  "filters": {
+    "all": "Tất cả Cảnh",
+    "interior": "Trong nhà",
+    "exterior": " Ngoài trời",
+    "day": "Ban ngày",
+    "night": "Ban đêm"
+  },
+  "folders": {
+    "new": "Thư mục Mới",
+    "rename": "Đổi tên Thư mục",
+    "delete": "Xóa Thư mục",
+    "untitled": "Thư mục Chưa đặt tên",
+    "namePlaceholder": "Tên thư mục",
+    "cancel": "Hủy",
+    "create": "Tạo",
+    "save": "Lưu",
+    "deleteButton": "Xóa",
+    "moveTo": "Chuyển đến",
+    "rootDirectory": "Thư mục gốc"
+  },
+  "common": {
+    "actions": {
+      "rename": "Đổi tên",
+      "delete": "Xóa",
+      "cancel": "Hủy",
+      "save": "Lưu",
+      "create": "Tạo",
+      "move": "Chuyển"
+    },
+    "viewpoint": "Góc nhìn",
+    "generating": "Đang tạo...",
+    "failed": "Thất bại",
+    "count": "mục"
+  },
+  "tooltip": {
+    "doubleClickCollapse": "Nhấp đúp để thu gọn cảnh con",
+    "doubleClickExpand": "Nhấp đúp để mở rộng cảnh con",
+    "doubleClickPreview": "Nhấp đúp để xem hình ảnh lớn"
+  }
+}

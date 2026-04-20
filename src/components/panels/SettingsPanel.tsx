@@ -10,6 +10,7 @@
  */
 
 import { useState, useMemo, useEffect, useCallback } from "react";
+import { useTranslation } from "react-i18next";
 import {
   isVisibleImageHostProvider,
   useAPIConfigStore,
@@ -92,6 +93,7 @@ const PLATFORM_ICONS: Record<string, React.ReactNode> = {
 };
 
 export function SettingsPanel() {
+  const { t } = useTranslation();
   const {
     providers,
     concurrency,
@@ -242,7 +244,7 @@ export function SettingsPanel() {
   // Delete provider
   const handleDelete = (id: string) => {
     removeProvider(id);
-    toast.success("已删除供应商");
+    toast.success(t('settings.messages.providerDeleted'));
   };
 
   const handleEditImageHost = (provider: ImageHostProvider) => {
@@ -252,7 +254,7 @@ export function SettingsPanel() {
 
   const handleDeleteImageHost = (id: string) => {
     removeImageHostProvider(id);
-    toast.success("已删除图床");
+    toast.success(t('settings.messages.imageHostDeleted'));
   };
 
   const handleTestImageHost = async (provider: ImageHostProvider) => {
@@ -266,10 +268,10 @@ export function SettingsPanel() {
       if (result.success) {
         toast.success(`图床 ${provider.name} 连接测试成功`);
       } else {
-        toast.error(`测试失败: ${result.error || '未知错误'}`);
+        toast.error(`${t('settings.messages.testFailed', {status: result.status || ''})}: ${result.error || ''}`);
       }
     } catch (error) {
-      toast.error('连接测试失败，请检查网络');
+      toast.error(t('settings.messages.testError'));
     } finally {
       setTestingImageHostId(null);
     }
@@ -279,7 +281,7 @@ export function SettingsPanel() {
   const testConnection = async (provider: IProvider) => {
     const keys = parseApiKeys(provider.apiKey);
     if (keys.length === 0) {
-      toast.error("请先配置 API Key");
+      toast.error(t('settings.messages.configureApiKey'));
       return;
     }
 
@@ -297,7 +299,7 @@ export function SettingsPanel() {
 
       if (provider.platform === "runninghub") {
         if (!normalizedBaseUrl) {
-          toast.error("请先配置 Base URL");
+          toast.error(t('settings.messages.configureBaseUrl', {defaultValue: '请先配置 Base URL'}));
           setTestingProvider(null);
           return;
         }
@@ -315,7 +317,7 @@ export function SettingsPanel() {
         // For RunningHub, 400/404 means auth is OK (task doesn't exist)
         if (response.status === 400 || response.status === 404) {
           setTestResults((prev) => ({ ...prev, [provider.id]: true }));
-          toast.success("连接测试成功");
+          toast.success(t('settings.messages.testSuccess'));
           setTestingProvider(null);
           return;
         }
@@ -337,7 +339,7 @@ export function SettingsPanel() {
       } else {
         // For providers without chat endpoint info, just mark as configured
         setTestResults((prev) => ({ ...prev, [provider.id]: true }));
-        toast.success(`${provider.name} 已配置`);
+        toast.success(t('settings.messages.providerConfigured', {defaultValue: '{{name}} 已配置'}).replace('{{name}}', provider.name));
         setTestingProvider(null);
         return;
       }
@@ -355,7 +357,7 @@ export function SettingsPanel() {
     } catch (error) {
       console.error("Connection test error:", error);
       setTestResults((prev) => ({ ...prev, [provider.id]: false }));
-      toast.error("连接测试失败，请检查网络");
+      toast.error(t('settings.messages.testError'));
     } finally {
       setTestingProvider(null);
     }
@@ -448,7 +450,7 @@ export function SettingsPanel() {
   // Unified storage handlers
   const handleSelectStoragePath = async () => {
     if (!window.storageManager) {
-      toast.error("请在桌面应用中使用此功能");
+      toast.error(t('settings.messages.storageDesktopOnly'));
       return;
     }
     const dir = await window.storageManager.selectDirectory();
@@ -477,10 +479,10 @@ export function SettingsPanel() {
         console.warn('Failed to clear IndexedDB:', e);
       }
       
-      toast.success("存储位置已更新，正在刷新...");
+      toast.success(t('settings.messages.storageUpdated'));
       setTimeout(() => window.location.reload(), 500);
     } else {
-      toast.error(`移动失败: ${result.error || "未知错误"}`);
+      toast.error(`${t('settings.messages.storageMoveFailed', {error: result.error || ''})}`);
     }
   };
 
@@ -490,9 +492,9 @@ export function SettingsPanel() {
     if (!dir) return;
     const result = await window.storageManager.exportData(dir);
     if (result.success) {
-      toast.success("数据已导出");
+      toast.success(t('settings.messages.exportSuccess'));
     } else {
-      toast.error(`导出失败: ${result.error || "未知错误"}`);
+      toast.error(`${t('settings.messages.exportFailed', {error: result.error || ''})}`);
     }
   };
 
@@ -500,7 +502,7 @@ export function SettingsPanel() {
     if (!window.storageManager) return;
     const dir = await window.storageManager.selectDirectory();
     if (!dir) return;
-    if (!confirm("导入将覆盖当前数据，是否继续？")) return;
+    if (!confirm(t('settings.messages.importConfirm'))) return;
     const result = await window.storageManager.importData(dir);
     if (result.success) {
       // 清除 localStorage 中的缓存，防止旧数据覆盖导入的数据
@@ -523,17 +525,17 @@ export function SettingsPanel() {
         console.warn('Failed to clear IndexedDB:', e);
       }
       
-      toast.success("数据已导入，正在刷新...");
+      toast.success(t('settings.messages.importSuccess'));
       // 延迟刷新页面以确保缓存清理完成
       setTimeout(() => window.location.reload(), 500);
     } else {
-      toast.error(`导入失败: ${result.error || "未知错误"}`);
+      toast.error(`${t('settings.messages.importFailed', {error: result.error || ''})}`);
     }
   };
 
   const handleLinkData = async () => {
     if (!window.storageManager) {
-      toast.error("请在桌面应用中使用此功能");
+      toast.error(t('settings.messages.storageDesktopOnly'));
       return;
     }
     const dir = await window.storageManager.selectDirectory();
@@ -542,12 +544,15 @@ export function SettingsPanel() {
     // Validate the directory first
     const validation = await window.storageManager.validateDataDir(dir);
     if (!validation.valid) {
-      toast.error(validation.error || "无效的数据目录");
+      toast.error(validation.error || t('settings.messages.invalidDataDir'));
       return;
     }
     
     // Confirm with user
-    const confirmMsg = `检测到 ${validation.projectCount || 0} 个项目文件，${validation.mediaCount || 0} 个素材文件。\n\n是否指向此目录？操作后建议重启应用。`;
+    const confirmMsg = t('settings.messages.dataDirConfirm', {
+      projectCount: validation.projectCount || 0,
+      mediaCount: validation.mediaCount || 0
+    });
     if (!confirm(confirmMsg)) return;
     
     const result = await window.storageManager.linkData(dir);
@@ -574,10 +579,10 @@ export function SettingsPanel() {
         console.warn('Failed to clear IndexedDB:', e);
       }
       
-      toast.success("已指向数据目录，正在刷新...");
+      toast.success(t('settings.messages.dataLinked'));
       setTimeout(() => window.location.reload(), 500);
     } else {
-      toast.error(`操作失败: ${result.error || "未知错误"}`);
+      toast.error(`${t('settings.messages.dataLinkFailed', {error: result.error || ''})}`);
     }
   };
 
@@ -587,10 +592,10 @@ export function SettingsPanel() {
     try {
       const result = await window.storageManager.clearCache();
       if (result.success) {
-        toast.success("缓存已清理");
+        toast.success(t('settings.messages.cacheCleared'));
         refreshCacheSize();
       } else {
-        toast.error(`清理失败: ${result.error || "未知错误"}`);
+        toast.error(`${t('settings.messages.cacheClearFailed', {error: result.error || ''})}`);
       }
     } finally {
       setIsClearingCache(false);
@@ -599,7 +604,7 @@ export function SettingsPanel() {
 
   const handleCheckForUpdates = async () => {
     if (!window.appUpdater) {
-      toast.error("请在桌面应用中使用此功能");
+      toast.error(t('settings.messages.storageDesktopOnly'));
       return;
     }
 
@@ -607,7 +612,7 @@ export function SettingsPanel() {
     try {
       const result = await window.appUpdater.checkForUpdates();
       if (!result.success) {
-        toast.error(`检查更新失败: ${result.error || "未知错误"}`);
+        toast.error(`${t('settings.messages.checkUpdateFailed', {error: result.error || ''})}`);
         return;
       }
 
@@ -621,7 +626,7 @@ export function SettingsPanel() {
       toast.success(`当前已是最新版本 v${result.currentVersion}`);
     } catch (error) {
       console.error("[SettingsPanel] Failed to check updates:", error);
-      toast.error("检查更新失败，请稍后重试");
+      toast.error(t('settings.messages.checkUpdateFailed', {error: ''}));
     } finally {
       setIsCheckingForUpdates(false);
     }
@@ -629,7 +634,7 @@ export function SettingsPanel() {
 
   const handleClearIgnoredVersion = () => {
     setUpdateSettings({ ignoredVersion: "" });
-    toast.success("已恢复更新提醒");
+    toast.success(t('settings.messages.ignoredVersionCleared'));
   };
 
   return (
@@ -639,17 +644,17 @@ export function SettingsPanel() {
         <div className="flex items-center gap-4">
           <h2 className="text-lg font-bold text-foreground flex items-center gap-3">
             <Settings className="w-5 h-5 text-primary" />
-            设置
+            {t('settings.panel.title')}
           </h2>
         </div>
         {activeTab === "api" && (
           <div className="flex items-center gap-3">
             <span className="text-xs text-muted-foreground font-mono bg-muted border border-border px-2 py-1 rounded">
-              已配置: {configuredCount}/{providers.length}
+              {t('settings.api.configured')}: {configuredCount}/{providers.length}
             </span>
             <Button onClick={() => setAddDialogOpen(true)} size="sm">
               <Plus className="h-4 w-4 mr-1" />
-              添加供应商
+              {t('settings.api.addProvider')}
             </Button>
           </div>
         )}
@@ -663,21 +668,21 @@ export function SettingsPanel() {
               className="data-[state=active]:bg-transparent data-[state=active]:shadow-none data-[state=active]:border-b-2 data-[state=active]:border-primary rounded-none px-4 h-12"
             >
               <Key className="h-4 w-4 mr-2" />
-              API 管理
+              {t('settings.api.title', {defaultValue: 'API 管理'})}
             </TabsTrigger>
             <TabsTrigger 
               value="advanced" 
               className="data-[state=active]:bg-transparent data-[state=active]:shadow-none data-[state=active]:border-b-2 data-[state=active]:border-primary rounded-none px-4 h-12"
             >
               <Layers className="h-4 w-4 mr-2" />
-              高级选项
+              {t('settings.api.advanced')}
             </TabsTrigger>
             <TabsTrigger 
               value="imagehost" 
               className="data-[state=active]:bg-transparent data-[state=active]:shadow-none data-[state=active]:border-b-2 data-[state=active]:border-primary rounded-none px-4 h-12"
             >
               <Upload className="h-4 w-4 mr-2" />
-              图床配置
+              {t('settings.imageHost.title')}
               {isImageHostConfigured() && (
                 <span className="ml-1 w-2 h-2 bg-green-500 rounded-full" />
               )}
@@ -857,7 +862,7 @@ export function SettingsPanel() {
                                   variant="ghost"
                                   size="icon"
                                   className="h-8 w-8"
-                                  title="同步模型列表"
+                                  title={t('settings.api.syncModels')}
                                   onClick={async () => {
                                     setSyncingProvider(provider.id);
                                     const result = await syncProviderModels(provider.id);
@@ -865,7 +870,7 @@ export function SettingsPanel() {
                                     if (result.success) {
                                       toast.success(`已同步 ${result.count} 个模型`);
                                     } else {
-                                      toast.error(result.error || '同步失败');
+                                      toast.error(result.error || t('settings.messages.syncFailed', {error: ''}));
                                     }
                                   }}
                                   disabled={!configured || syncingProvider === provider.id}
@@ -881,7 +886,7 @@ export function SettingsPanel() {
                                   variant="ghost"
                                   size="icon"
                                   className="h-8 w-8"
-                                  title="测试连接"
+                                  title={t('settings.api.testConnection')}
                                   onClick={() => testConnection(provider)}
                                   disabled={!configured || isTesting}
                                 >
@@ -900,7 +905,7 @@ export function SettingsPanel() {
                                   variant="ghost"
                                   size="icon"
                                   className="h-8 w-8"
-                                  title="编辑"
+                                  title={t('settings.api.edit')}
                                   onClick={() => handleEdit(provider)}
                                 >
                                   <Pencil className="h-4 w-4" />
@@ -1075,7 +1080,7 @@ export function SettingsPanel() {
                   size="sm"
                   onClick={() => {
                     resetAdvancedOptions();
-                    toast.success("已恢复默认设置");
+                    toast.success(t('settings.advanced.reset'));
                   }}
                 >
                   <RotateCcw className="h-4 w-4 mr-1" />
@@ -1251,11 +1256,11 @@ export function SettingsPanel() {
                                 )}
                               </div>
                               <p className="text-xs text-muted-foreground">
-                                {provider.platform} · {endpoint || '未设置地址'}
+                                {provider.platform} · {endpoint || t('settings.api.noProvidersDesc', {defaultValue: '未设置地址'})}
                               </p>
                               <p className="text-xs text-muted-foreground">
                                 {provider.apiKeyOptional && keyCount === 0
-                                  ? "游客上传（无需 Key）"
+                                  ? t('settings.imageHost.guestUpload')
                                   : `${keyCount} 个 Key`}
                               </p>
                             </div>
@@ -1279,7 +1284,7 @@ export function SettingsPanel() {
                               {testingImageHostId === provider.id ? (
                                 <Loader2 className="h-4 w-4 animate-spin" />
                               ) : (
-                                "测试连接"
+                                t('settings.api.testConnection')
                               )}
                             </Button>
                             <Button size="sm" variant="outline" onClick={() => handleEditImageHost(provider)}>
@@ -1402,8 +1407,8 @@ export function SettingsPanel() {
                   <Label className="text-xs text-muted-foreground">数据存储位置（包含项目和素材）</Label>
                   <div className="flex items-center gap-2">
                     <Input
-                      value={storagePaths.basePath || '默认位置'}
-                      placeholder="默认位置"
+                      value={storagePaths.basePath || t('settings.storage.storageLocation.defaultLocation')}
+                      placeholder={t('settings.storage.storageLocation.defaultLocation')}
                       readOnly
                       className="font-mono text-xs"
                     />
@@ -1465,7 +1470,7 @@ export function SettingsPanel() {
                   <div>
                     <p className="text-sm font-medium">缓存大小</p>
                     <p className="text-xs text-muted-foreground">
-                      {isCacheLoading ? "计算中..." : formatBytes(cacheSize)}
+                      {isCacheLoading ? t('settings.storage.cacheManagement.calculating') : formatBytes(cacheSize)}
                     </p>
                   </div>
                   <div className="flex items-center gap-2">
@@ -1486,7 +1491,7 @@ export function SettingsPanel() {
                       {isClearingCache ? (
                         <Loader2 className="h-4 w-4 animate-spin" />
                       ) : (
-                        "清理"
+                        t('settings.storage.cacheManagement.clear')
                       )}
                     </Button>
                   </div>

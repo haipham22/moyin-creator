@@ -1,0 +1,191 @@
+{
+  "panel": {
+    "title": "Cài đặt",
+    "subtitle": "Cấu hình tùy chỉnh ứng dụng"
+  },
+  "api": {
+    "title": "Quản lý API",
+    "configured": "Đã cấu hình",
+    "advanced": "Tùy chọn Nâng cao",
+    "addProvider": "Thêm Nhà cung cấp",
+    "editProvider": "Chỉnh sửa Nhà cung cấp",
+    "deleteProvider": "Xóa Nhà cung cấp",
+    "providerName": "Tên Nhà cung cấp",
+    "apiKey": "Khóa API",
+    "baseUrl": "URL Cơ sở",
+    "enabled": "Đã bật",
+    "concurrency": "Đồng thời",
+    "addKey": "Thêm Khóa",
+    "removeKey": "Xóa Khóa",
+    "providerList": "Nhà cung cấp API",
+    "noProviders": "Chưa cấu hình nhà cung cấp nào",
+    "noProvidersDesc": "Khuyến nghị sử dụng MemeFast API cho 543+ mô hình",
+    "getApiKey": "Lấy Khóa API",
+    "models": "Mô hình",
+    "keys": "Khóa",
+    "syncModels": "Đồng bộ danh sách mô hình",
+    "testConnection": "Kiểm tra kết nối",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "confirmDelete": "Xác nhận Xóa",
+    "confirmDeleteDesc": "Bạn có chắc chắn muốn xóa {{name}}? Hành động này không thể hoàn tác.",
+    "cancel": "Hủy",
+    "baseUrlLabel": "URL Cơ sở:",
+    "apiKeyLabel": "Khóa API:",
+    "additionalKeys": "+{{count}} nữa",
+    "recommended": "Khuyến nghị",
+    "configuredBadge": "Đã cấu hình"
+  },
+  "security": {
+    "title": "Thông báo Bảo mật",
+    "description": "Tất cả Khóa API được lưu trữ cục bộ trong trình duyệt của bạn. Không bao giờ tải lên bất kỳ máy chủ nào. Hỗ trợ xoay vòng nhiều khóa với tự động chuyển đổi khi lỗi."
+  },
+  "memefast": {
+    "title": "MemeFast API",
+    "recommended": "Khuyến nghị",
+    "description": "Truy cập tất cả trong một 543+ mô hình AI, hỗ trợ GPT / Claude / Gemini / DeepSeek / Sora và nhiều hơn nữa",
+    "getKey": "Lấy Khóa API",
+    "getKeyDesc": "Lấy khóa từ MemeFast API",
+    "noKeyDesc": "Chưa cấu hình nhà cung cấp nào",
+    "getConfigKey": "Vui lòng cấu hình Khóa API trước"
+  },
+  "features": {
+    "title": "Liên kết Tính năng",
+    "bindToFeature": "Liên kết đến Tính năng",
+    "selectFeature": "Chọn Tính năng"
+  },
+  "global": {
+    "title": "Cài đặt Toàn cục",
+    "concurrencyLabel": "Số lượng Tạo Đồng thời",
+    "concurrencyDesc": "Số lượng tác vụ tạo cùng lúc (có thể đặt cao hơn với nhiều khóa, khuyến nghị không vượt quá số lượng khóa)"
+  },
+  "advanced": {
+    "title": "Tùy chọn Tạo Nâng cao",
+    "subtitle": "Các tùy chọn này ảnh hưởng đến hành vi tạo video trong bảng Đạo diễn AI",
+    "reset": "Khôi phục Mặc định",
+    "visualContinuity": {
+      "title": "Tính liên tục Thị giác",
+      "description": "Tự động chuyển khung cuối cùng của cảnh trước đến cảnh tiếp theo làm hình ảnh tham chiếu, duy trì tính nhất quán của phong cách thị giác và ngoại hình nhân vật",
+      "recommendation": "Khuyến nghị · Phù hợp cho tường thuật liên tục và tạo video dài"
+    },
+    "resumeGeneration": {
+      "title": "Tiếp tục Tạo",
+      "description": "Tiếp tục từ nơi bạn đã dừng sau khi gián đoạn tạo hàng loạt, không cần bắt đầu lại từ đầu",
+      "recommendation": "Khuyến nghị · Ngăn mất tiến trình do gián đoạn mạng hoặc hết thời gian API"
+    },
+    "contentModeration": {
+      "title": "Dung sai Kiểm duyệt Nội dung",
+      "description": "Tự động bỏ qua các cảnh có nội dung nhạy cảm và tiếp tục tạo các cảnh khác",
+      "recommendation": "Khuyến nghị · Ngăn chặn lỗi cảnh riêng lẻ làm gián đoạn toàn bộ quá trình"
+    },
+    "autoModelSwitch": {
+      "title": "Tự động Chuyển đổi Mô hình",
+      "description": "Cảnh đầu tiên sử dụng text-to-video (t2v), các cảnh tiếp theo sử dụng image-to-video (i2v)",
+      "recommendation": "Mặc định tắt · Yêu cầu cấu hình nhiều mô hình"
+    },
+    "info": "Các tùy chọn này ảnh hưởng đến hành vi tạo video trong bảng Đạo diễn AI. Nếu bạn không chắc chắn về một tùy chọn, hãy giữ cài đặt mặc định."
+  },
+  "imageHost": {
+    "title": "Cấu hình Lưu trữ Hình ảnh",
+    "subtitle": "Lưu trữ hình ảnh lưu trữ hình ảnh tạm thời trong quá trình tạo video (như trích xuất khung hình, chuyển khung, v.v.)",
+    "addHost": "Thêm",
+    "editHost": "Chỉnh sửa",
+    "deleteHost": "Xóa",
+    "testConnection": "Kiểm tra Kết nối",
+    "noProviders": "Chưa có cấu hình lưu trữ hình ảnh",
+    "configured": "Đã cấu hình",
+    "notConfigured": "Chưa cấu hình",
+    "guestUpload": "Tải lên khách (không cần khóa)",
+    "keys": "{{count}} khóa",
+    "enabled": "Đã bật",
+    "info": "Lưu trữ hình ảnh lưu trữ hình ảnh tạm thời trong quá trình tạo video, chủ yếu cho tính năng 'Tính liên tục Thị giác'. Không có lưu trữ hình ảnh, chuyển khung giữa các cảnh sẽ bị hạn chế. Bật nhiều lưu trữ hình ảnh sẽ sử dụng chúng theo vòng quay, tự động chuyển đổi khi lỗi.",
+    "defaultInfo": "Lưu trữ hình ảnh SCDN được bật theo mặc định, không cần điền KHÓA; ImgBB mặc định tắt, bật và kiểm tra tính sẵn sàng thủ công nếu cần."
+  },
+  "storage": {
+    "title": "Cài đặt Lưu trữ",
+    "subtitle": "Thiết lập chính sách chia sẻ tài nguyên, vị trí lưu trữ và quản lý bộ nhớ đệm",
+    "desktopOnly": "Cài đặt lưu trữ chỉ có sẵn trong phiên bản máy tính để bàn.",
+    "resourceSharing": {
+      "title": "Chia sẻ Tài nguyên",
+      "shareCharacters": "Chia sẻ thư viện nhân vật giữa các dự án",
+      "shareCharactersDesc": "Khi tắt, chỉ hiển thị cho dự án hiện tại",
+      "shareScenes": "Chia sẻ thư viện cảnh giữa các dự án",
+      "shareScenesDesc": "Khi tắt, chỉ hiển thị cho dự án hiện tại",
+      "shareMedia": "Chia sẻ thư viện phương tiện giữa các dự án",
+      "shareMediaDesc": "Khi tắt, chỉ hiển thị cho dự án hiện tại"
+    },
+    "storageLocation": {
+      "title": "Vị trí Lưu trữ",
+      "dataLocation": "Vị trí lưu trữ dữ liệu (bao gồm dự án và phương tiện)",
+      "defaultLocation": "Vị trí mặc định",
+      "select": "Chọn",
+      "export": "Xuất",
+      "import": "Nhập",
+      "warning": "⚠️ Thay đổi vị trí sẽ di chuyển dữ liệu hiện có đến thư mục mới (tự động tạo thư mục con projects/ và media/)"
+    },
+    "dataRecovery": {
+      "title": "Phục hồi Dữ liệu",
+      "description": "Sau khi chuyển thiết bị hoặc cài lại hệ thống, trỏ đến thư mục dữ liệu hiện có để khôi phục tất cả cấu hình và dự án",
+      "selectDirectory": "Trỏ đến thư mục dữ liệu hiện có",
+      "hint": "💡 Chọn thư mục dữ liệu chứa các thư mục con projects/ và media/, khởi động lại ứng dụng sau khi thao tác."
+    },
+    "cacheManagement": {
+      "title": "Quản lý Bộ nhớ đệm",
+      "cacheSize": "Kích thước bộ nhớ đệm",
+      "calculating": "Đang tính toán...",
+      "refresh": "Làm mới",
+      "clear": "Xóa",
+      "autoClean": "Tự động xóa",
+      "autoCleanDesc": "Mặc định tắt",
+      "cleanLabel": "Xóa",
+      "cleanBefore": "Tệp bộ nhớ đệm cũ hơn {{days}} ngày"
+    },
+    "appUpdate": {
+      "title": "Cập nhật Ứng dụng",
+      "currentVersion": "Phiên bản hiện tại",
+      "checkUpdate": "Kiểm tra Cập nhật",
+      "autoCheck": "Tự động kiểm tra cập nhật khi khởi động",
+      "autoCheckDesc": "Khi bật, phiên bản máy tính để bàn sẽ tự động kiểm tra danh sách phiên bản từ xa khi khởi động và nhắc phiên bản mới",
+      "ignoredVersion": "Phiên bản đã bỏ qua",
+      "restoreReminder": "Khôi phục nhắc nhở",
+      "desktopOnly": "Tính năng này chỉ có sẵn trong phiên bản đóng gói máy tính để bàn."
+    }
+  },
+  "messages": {
+    "providerDeleted": "Đã xóa nhà cung cấp",
+    "providerConfigured": "{{name}} đã cấu hình",
+    "imageHostDeleted": "Đã xóa máy chủ hình ảnh",
+    "configureApiKey": "Vui lòng cấu hình Khóa API trước",
+    "syncSuccess": "Đã đồng bộ {{count}} mô hình",
+    "syncFailed": "Đồng bộ mô hình thất bại: {{error}}",
+    "testSuccess": "Kiểm tra kết nối thành công",
+    "testFailed": "Kiểm tra kết nối thất bại ({{status}})",
+    "testError": "Kiểm tra kết nối thất bại, vui lòng kiểm tra mạng",
+    "imageHostTestSuccess": "Kiểm tra kết nối máy chủ hình ảnh {{name}} thành công",
+    "storageDesktopOnly": "Vui lòng sử dụng tính năng này trong ứng dụng máy tính để bàn",
+    "storageUpdated": "Đã cập nhật vị trí lưu trữ, đang làm mới...",
+    "storageMoveFailed": "Di chuyển thất bại: {{error}}",
+    "exportSuccess": "Đã xuất dữ liệu",
+    "exportFailed": "Xuất thất bại: {{error}}",
+    "importConfirm": "Nhập sẽ ghi đè dữ liệu hiện tại, tiếp tục?",
+    "importSuccess": "Đã nhập dữ liệu, đang làm mới...",
+    "importFailed": "Nhập thất bại: {{error}}",
+    "invalidDataDir": "Thư mục dữ liệu không hợp lệ",
+    "dataDirConfirm": "Phát hiện {{projectCount}} tệp dự án, {{mediaCount}} tệp phương tiện.\n\nTrỏ đến thư mục này? Khuyến nghị khởi động lại sau khi thao tác.",
+    "dataLinked": "Đã trỏ đến thư mục dữ liệu, đang làm mới...",
+    "dataLinkFailed": "Thao tác thất bại: {{error}}",
+    "cacheCleared": "Đã xóa bộ nhớ đệm",
+    "cacheClearFailed": "Xóa thất bại: {{error}}",
+    "checkUpdateFailed": "Kiểm tra cập nhật thất bại: {{error}}",
+    "alreadyLatest": "Đã ở phiên bản mới nhất v{{version}}",
+    "ignoredVersionCleared": "Đã khôi phục nhắc nhở cập nhật"
+  },
+  "toasts": {
+    "memefastDefaultApplied": "Đã tự động áp dụng ràng buộc mặc định memefast",
+    "syncedModels": "Đã tự động đồng bộ {{count}} mô hình"
+  },
+  "about": {
+    "title": "Moyin Creator",
+    "version": "v{{version}} · Công cụ tạo video anime được hỗ trợ bởi AI"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "panel": {
+    "title": "导演面板",
+    "subtitle": "分镜板和镜头管理"
+  },
+  "actions": {
+    "addShot": "添加镜头",
+    "editShot": "编辑镜头",
+    "deleteShot": "删除镜头",
+    "arrangeShots": "排列镜头",
+    "preview": "预览",
+    "export": "导出分镜板"
+  },
+  "shot": {
+    "title": "镜头",
+    "type": "镜头类型",
+    "duration": "时长",
+    "camera": "摄像机运动",
+    "angle": "摄像机角度",
+    "composition": "构图"
+  },
+  "storyboard": {
+    "title": "分镜板",
+    "thumbnail": "缩略图",
+    "fullView": "完整视图",
+    "gridView": "网格视图"
+  },
+  "timeline": {
+    "title": "时间轴",
+    "startTime": "开始时间",
+    "endTime": "结束时间",
+    "duration": "时长"
+  },
+  "trailer": {
+    "title": "预告片生成",
+    "generate": "生成预告片",
+    "selectShots": "选择镜头",
+    "duration": "时长",
+    "generating": "正在生成预告片..."
+  }
+}

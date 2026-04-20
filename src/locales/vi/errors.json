@@ -1,0 +1,36 @@
+{
+  "general": {
+    "unknown": "Đã xảy ra lỗi không xác định",
+    "network": "Lỗi mạng. Vui lòng kiểm tra kết nối của bạn.",
+    "timeout": "Yêu cầu quá giờ. Vui lòng thử lại.",
+    "unauthorized": "Chưa được ủy quyền. Vui lòng kiểm tra thông tin đăng nhập của bạn."
+  },
+  "api": {
+    "missingKey": "Thiếu khóa API",
+    "invalidKey": "Khóa API không hợp lệ",
+    "quotaExceeded": "Đã vượt quá hạn ngạch API",
+    "rateLimit": "Vượt quá giới hạn tốc độ. Vui lòng thử lại sau."
+  },
+  "file": {
+    "notFound": "Không tìm thấy tệp",
+    "invalidFormat": "Định dạng tệp không hợp lệ",
+    "uploadFailed": "Tải lên tệp thất bại",
+    "saveFailed": "Lưu tệp thất bại"
+  },
+  "project": {
+    "loadFailed": "Tải dự án thất bại",
+    "saveFailed": "Lưu dự án thất bại",
+    "corrupted": "Tệp dự án đã bị hỏng"
+  },
+  "generation": {
+    "failed": "Tạo thất bại",
+    "cancelled": "Đã hủy tạo",
+    "timeout": "Tạo quá giờ"
+  },
+  "validation": {
+    "required": "Trường này là bắt buộc",
+    "invalid": "Đầu vào không hợp lệ",
+    "tooShort": "Quá ngắn",
+    "tooLong": "Quá dài"
+  }
+}

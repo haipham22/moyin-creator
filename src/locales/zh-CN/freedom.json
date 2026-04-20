@@ -1,0 +1,33 @@
+{
+  "panel": {
+    "title": "自由创作面板",
+    "subtitle": "创意自由工作空间"
+  },
+  "actions": {
+    "create": "创建",
+    "edit": "编辑",
+    "delete": "删除",
+    "duplicate": "复制",
+    "arrange": "排列"
+  },
+  "workspace": {
+    "title": "工作空间",
+    "canvas": "画布",
+    "timeline": "时间轴",
+    "layers": "图层"
+  },
+  "tools": {
+    "select": "选择",
+    "draw": "绘制",
+    "text": "文本",
+    "shape": "形状",
+    "image": "图像"
+  },
+  "properties": {
+    "title": "属性",
+    "position": "位置",
+    "size": "大小",
+    "rotation": "旋转",
+    "opacity": "不透明度"
+  }
+}

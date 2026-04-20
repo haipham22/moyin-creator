@@ -103,11 +103,13 @@ export default defineConfig({
   renderer: {
     root: '.',
     build: {
+      target: 'esnext',
       rollupOptions: {
         input: {
           index: path.resolve(__dirname, 'index.html')
         }
-      }
+      },
+      assets: ['src/locales/**/*']
     },
     resolve: {
       alias: {
@@ -122,5 +124,10 @@ export default defineConfig({
       apiCorsProxyPlugin(),
       react(),
     ],
+    optimizeDeps: {
+      esbuildOptions: {
+        target: 'esnext'
+      }
+    },
   },
 })
