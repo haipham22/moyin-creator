@@ -117,6 +117,16 @@ export class ASTParser {
   }
 
   private shouldTranslate(text: string): boolean {
+    // Skip CSS class names (contains only letters, numbers, hyphens, underscores)
+    if (/^[a-zA-Z0-9_-]+$/.test(text) && text.length < 20) {
+      return false;
+    }
+
+    // Skip single-word English (likely CSS classes or IDs)
+    if (/^[a-zA-Z]+$/.test(text)) {
+      return false;
+    }
+
     const cjkOrEnglishRegex = /[\u4e00-\u9fff\u3400-\u4dbf\u3040-\u309f\u30a0-\u30ff]|[a-zA-Z]{3,}/;
     return text.length >= 2 && cjkOrEnglishRegex.test(text) && !/^[\s\p{P}]+$/u.test(text);
   }
