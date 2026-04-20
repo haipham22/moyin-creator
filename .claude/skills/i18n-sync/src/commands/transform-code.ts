@@ -259,6 +259,11 @@ function transformFile(
         return;
       }
 
+      // Skip if parent is an object property (key)
+      if (t.isObjectProperty(path.parent) && path.parent.key === path.node) {
+        return;
+      }
+
       const text = path.node.value;
       const match = strings.find(s =>
         s.text === text &&
@@ -269,13 +274,18 @@ function transformFile(
         const { key, namespace } = keyGenerator.generateFullKey(match);
         keys.push(key);
 
-        path.replaceWith(
-          t.callExpression(
-            t.identifier('t'),
-            [t.stringLiteral(`${namespace}:${key}`)]
-          )
-        );
-        replacements++;
+        // Only replace if it's safe to do so
+        try {
+          path.replaceWith(
+            t.callExpression(
+              t.identifier('t'),
+              [t.stringLiteral(`${namespace}:${key}`)]
+            )
+          );
+          replacements++;
+        } catch {
+          // Skip this replacement if it fails validation
+        }
       }
     }
   });
