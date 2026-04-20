@@ -60,8 +60,15 @@ export class ASTParser {
       JSXAttribute: (path: any) => {
         if (t.isStringLiteral(path.node.value)) {
           const text = path.node.value.value;
+          const attrName = path.node.name.name;
+
+          // Skip non-translatable attributes
+          const skipAttrs = ['className', 'class', 'id', 'style', 'src', 'href', 'type', 'name', 'value', 'key'];
+          if (skipAttrs.includes(attrName)) {
+            return;
+          }
+
           if (this.shouldTranslate(text)) {
-            const attrName = path.node.name.name;
             results.push({
               file: filePath,
               line: path.node.loc?.start.line || 0,
@@ -118,7 +125,8 @@ export class ASTParser {
 
   private shouldTranslate(text: string): boolean {
     // Skip CSS class names (contains only letters, numbers, hyphens, underscores)
-    if (/^[a-zA-Z0-9_-]+$/.test(text) && text.length < 20) {
+    // Remove length restriction - CSS classes can be very long (e.g., Tailwind utilities)
+    if (/^[a-zA-Z0-9_-]+$/.test(text)) {
       return false;
     }
 
