@@ -1,9 +1,11 @@
 import { readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import parser from '@babel/parser';
-import traverse from '@babel/traverse';
+import traverseModule from '@babel/traverse';
 import generate from '@babel/generator';
 import * as t from '@babel/types';
+
+const traverse = (traverseModule as any).default || traverseModule;
 import { glob } from 'glob';
 import { GitStateManager } from '../core/git-state.js';
 import { FileTracker } from '../core/file-tracker.js';
@@ -147,8 +149,8 @@ function transformFile(
   let hasUseTranslation = false;
   let hasReactI18nextImport = false;
 
-  traverse(ast, {
-    ImportDeclaration(path) {
+  (traverse as any)(ast, {
+    ImportDeclaration(path: any) {
       if (path.node.source.value === 'react-i18next') {
         hasReactI18nextImport = true;
         for (const spec of path.node.specifiers) {
@@ -162,9 +164,9 @@ function transformFile(
     }
   });
 
-  traverse(ast, {
+  (traverse as any)(ast, {
     Program: {
-      exit(path) {
+      exit(path: any) {
         if (!hasReactI18nextImport && replacements > 0) {
           const importDecl = t.importDeclaration(
             [t.importSpecifier(
@@ -178,7 +180,7 @@ function transformFile(
       }
     },
 
-    FunctionDeclaration(path) {
+    FunctionDeclaration(path: any) {
       if (t.isIdentifier(path.node.id) &&
           path.node.id.name.match(/^[A-Z]/) &&
           !hasUseTranslation &&
@@ -188,7 +190,7 @@ function transformFile(
       }
     },
 
-    VariableDeclarator(path) {
+    VariableDeclarator(path: any) {
       if (t.isIdentifier(path.node.id) &&
           path.node.id.name.match(/^[A-Z]/) &&
           (t.isArrowFunctionExpression(path.node.init) ||
@@ -203,7 +205,7 @@ function transformFile(
       }
     },
 
-    JSXText(path) {
+    JSXText(path: any) {
       const text = path.node.value.trim();
       const match = strings.find(s =>
         s.text === text &&
@@ -225,7 +227,7 @@ function transformFile(
       }
     },
 
-    JSXAttribute(path) {
+    JSXAttribute(path: any) {
       if (t.isStringLiteral(path.node.value)) {
         const text = path.node.value.value;
         const match = strings.find(s =>
@@ -248,7 +250,7 @@ function transformFile(
       }
     },
 
-    StringLiteral(path) {
+    StringLiteral(path: any) {
       if (t.isImportDeclaration(path.parent) ||
           (t.isCallExpression(path.parent) &&
            t.isIdentifier(path.parent.callee) &&
