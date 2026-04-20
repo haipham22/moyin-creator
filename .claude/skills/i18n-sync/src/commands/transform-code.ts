@@ -2,10 +2,11 @@ import { readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import parser from '@babel/parser';
 import traverseModule from '@babel/traverse';
-import generate from '@babel/generator';
+import generatorModule from '@babel/generator';
 import * as t from '@babel/types';
 
 const traverse = (traverseModule as any).default || traverseModule;
+const generate = (generatorModule as any).default || generatorModule;
 import { glob } from 'glob';
 import { GitStateManager } from '../core/git-state.js';
 import { FileTracker } from '../core/file-tracker.js';
