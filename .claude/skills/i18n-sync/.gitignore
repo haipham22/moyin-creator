@@ -1,0 +1,10 @@
+# Skill state files (excluded from git)
+.state/
+.cache/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo

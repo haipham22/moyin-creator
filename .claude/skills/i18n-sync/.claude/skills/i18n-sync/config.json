@@ -1,0 +1,30 @@
+{
+  "localesPath": "src/locales",
+  "sourceLang": "zh-CN",
+  "targetLangs": [
+    "en",
+    "vi"
+  ],
+  "namespaces": [
+    "common",
+    "script",
+    "characters",
+    "scenes",
+    "director",
+    "sclass",
+    "freedom",
+    "settings",
+    "errors"
+  ],
+  "excludePatterns": [
+    "**/node_modules/**",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "**/dist/**",
+    "**/out/**"
+  ],
+  "componentExtensions": [
+    ".tsx",
+    ".jsx"
+  ]
+}
