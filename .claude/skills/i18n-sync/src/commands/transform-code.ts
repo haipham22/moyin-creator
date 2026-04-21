@@ -43,9 +43,13 @@ export async function transformCode(options: Partial<TransformOptions> = {}): Pr
   log.info(`Transforming files in ${scanPath}...`);
   log.divider();
 
-  const files = await glob(`${scanPath}/**/*.{tsx,jsx}`, {
-    ignore: config.excludePatterns
-  });
+  // Check if scanPath is a specific file or a directory
+  const isFile = scanPath.match(/\.(tsx|jsx)$/);
+  const files = isFile
+    ? [scanPath]
+    : await glob(`${scanPath}/**/*.{tsx,jsx}`, {
+        ignore: config.excludePatterns
+      });
 
   const results: TransformResult[] = [];
   const allNewKeys: Record<string, Record<string, string>> = {};
@@ -54,8 +58,21 @@ export async function transformCode(options: Partial<TransformOptions> = {}): Pr
     const fullPath = file;
     const code = fileTracker.readFile(fullPath);
 
+    // Skip files that already have useTranslation imported (already transformed)
+    if (code.includes('useTranslation') && code.includes('react-i18next')) {
+      log.info(`Skipping ${file} (already has useTranslation)`);
+      continue;
+    }
+
     const strings = astParser.findHardcodedStrings(code, fullPath);
     if (strings.length === 0) continue;
+
+    // Skip files with too many strings (performance issue)
+    if (strings.length > 200) {
+      log.warn(`Skipping ${file} (${strings.length} strings exceeds limit of 200)`);
+      log.warn('  Consider splitting this file into smaller components');
+      continue;
+    }
 
     log.info(`Processing ${file} (${strings.length} strings)`);
 
@@ -147,24 +164,42 @@ function transformFile(
     namespaces.add(s.namespace);
   }
 
-  let hasUseTranslation = false;
   let hasReactI18nextImport = false;
+  const componentsNeedingHook = new Set<any>();
+  const processedNamespaces = new Map<any, string[]>(); // component -> namespaces
 
+  // Check imports first
   (traverse as any)(ast, {
     ImportDeclaration(path: any) {
       if (path.node.source.value === 'react-i18next') {
         hasReactI18nextImport = true;
-        for (const spec of path.node.specifiers) {
-          if (t.isImportSpecifier(spec) &&
-              t.isIdentifier(spec.imported) &&
-              spec.imported.name === 'useTranslation') {
-            hasUseTranslation = true;
-          }
-        }
       }
     }
   });
 
+  // Collect all potential components (functions with uppercase names or that return JSX)
+  (traverse as any)(ast, {
+    FunctionDeclaration(path: any) {
+      if (t.isIdentifier(path.node.id) && path.node.id.name.match(/^[A-Z]/)) {
+        componentsNeedingHook.add(path);
+        processedNamespaces.set(path, []);
+      }
+    },
+
+    VariableDeclarator(path: any) {
+      if (t.isIdentifier(path.node.id) && path.node.id.name.match(/^[A-Z]/) &&
+          (t.isArrowFunctionExpression(path.node.init) ||
+           t.isFunctionExpression(path.node.init))) {
+        componentsNeedingHook.add(path.get('init'));
+        processedNamespaces.set(path.get('init'), []);
+      }
+    },
+  });
+
+  // Track which functions actually get replacements
+  const functionsWithReplacements = new Set<any>();
+
+  // Second pass: do the replacements and track which functions need hooks
   (traverse as any)(ast, {
     Program: {
       exit(path: any) {
@@ -178,31 +213,29 @@ function transformFile(
           );
           path.node.body.unshift(importDecl);
         }
+
+        // Add hooks to functions that had replacements
+        for (const func of functionsWithReplacements) {
+          if (componentsNeedingHook.has(func)) {
+            const ns = processedNamespaces.get(func) || Array.from(namespaces);
+            addTranslationHook(func, ns);
+          }
+        }
       }
     },
 
     FunctionDeclaration(path: any) {
-      if (t.isIdentifier(path.node.id) &&
-          path.node.id.name.match(/^[A-Z]/) &&
-          !hasUseTranslation &&
-          replacements > 0) {
-        addTranslationHook(path, Array.from(namespaces));
-        hasUseTranslation = true;
+      if (componentsNeedingHook.has(path)) {
+        // Will add hook later if replacements happen
+        const originalVisitor = path.parentPath.parentPath;
+        // We'll track this during replacement
       }
     },
 
     VariableDeclarator(path: any) {
-      if (t.isIdentifier(path.node.id) &&
-          path.node.id.name.match(/^[A-Z]/) &&
-          (t.isArrowFunctionExpression(path.node.init) ||
-           t.isFunctionExpression(path.node.init)) &&
-          !hasUseTranslation &&
-          replacements > 0) {
-        const funcPath = path.get('init');
-        if (funcPath.isArrowFunctionExpression() || funcPath.isFunctionExpression()) {
-          addTranslationHook(funcPath as any, Array.from(namespaces));
-          hasUseTranslation = true;
-        }
+      const funcPath = path.get('init');
+      if (componentsNeedingHook.has(funcPath)) {
+        // Will add hook later if replacements happen
       }
     },
 
@@ -230,6 +263,14 @@ function transformFile(
 
     JSXAttribute(path: any) {
       if (t.isStringLiteral(path.node.value)) {
+        const attrName = path.node.name.name;
+
+        // Skip non-translatable attributes
+        const skipAttrs = ['className', 'class', 'id', 'style', 'src', 'href', 'type', 'name', 'value', 'key'];
+        if (skipAttrs.includes(attrName)) {
+          return;
+        }
+
         const text = path.node.value.value;
         const match = strings.find(s =>
           s.text === text &&
@@ -302,6 +343,32 @@ function transformFile(
     replacements,
     keys
   };
+}
+
+// Helper function to check if a node is a React component
+function isReactComponent(node: any): boolean {
+  if (!node) return false;
+
+  // Check if it returns JSX
+  if (node.body) {
+    let hasJSX = false;
+    (traverse as any)(node, {
+      JSXElement(path: any) {
+        hasJSX = true;
+      },
+      JSXFragment(path: any) {
+        hasJSX = true;
+      }
+    });
+    if (hasJSX) return true;
+  }
+
+  // Check if function name starts with uppercase (React convention)
+  if (node.id && t.isIdentifier(node.id) && node.id.name.match(/^[A-Z]/)) {
+    return true;
+  }
+
+  return false;
 }
 
 function addTranslationHook(

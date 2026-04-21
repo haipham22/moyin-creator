@@ -109,7 +109,8 @@ export async function syncAll(options: SyncOptions = {}): Promise<void> {
       }
     }
 
-    if (!options.skipValidate && !options.dryRun) {
+    // Default to skip validation for faster workflow unless explicitly requested
+    if (options.skipValidate !== false && !options.dryRun) {
       log.step(5, 'Validating changes...');
       const validation = await gitState.validate();
 

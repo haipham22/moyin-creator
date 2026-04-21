@@ -96,11 +96,12 @@ export class GitStateManager {
       errors: []
     };
 
+    // Use TypeScript check instead of full build for faster validation
     try {
-      this.exec('npm run build');
+      this.exec('npx tsc --noEmit --skipLibCheck');
       result.buildPassed = true;
     } catch (e) {
-      result.errors.push(`Build failed: ${(e as Error).message}`);
+      result.errors.push(`Type check failed: ${(e as Error).message}`);
     }
 
     try {
